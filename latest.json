@@ -1,16 +1,16 @@
 {
   "version": "2.5.0",
-  "commitSha": "587fc26766740223d97728220b3632b31b113716",
-  "shortSha": "587fc26",
-  "commitEpoch": 1795928118,
-  "commitMessage": "fix: manter selecao vermelha dinamica apenas no item ativo da barra lateral",
+  "commitSha": "dcf295bcae17020bd241872a0720a354c5609632",
+  "shortSha": "dcf295b",
+  "commitEpoch": 1795928539,
+  "commitMessage": "feat: exibir CPU e GPU juntos nos cards AMD e Intel quando ambos forem da mesma marca",
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-11-29T01:55:18-03:00",
-  "releaseTag": "v2.5.0-1795928118-587fc26",
-  "exeSha256": "41de899d135ef5eac4cdd0c090ec0a5a275722c3bc22c1d1a57aef71a16cb7ec",
-  "modulesSha256": "ce53aed284397292949ae7ecc3b14db2c1cda71e9b8f65aa3dc127cde3684494",
-  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.5.0-1795928118-587fc26/VORTEX_PRO_OPTIMIZER.exe",
-  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.5.0-1795928118-587fc26/VORTEX_PRO_SETUP.exe",
-  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.5.0-1795928118-587fc26/vortex_modules.vpx",
-  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.5.0-1795928118-587fc26"
+  "commitDate": "2026-11-29T02:02:19-03:00",
+  "releaseTag": "v2.5.0-1795928539-dcf295b",
+  "exeSha256": "67525f8b623b7eb6c7fe5f46903484ae37411d48d24a5348fa9b1688b933cd5b",
+  "modulesSha256": "96bfa95eee85d6192d282e651eb4ff90b13aa2d2ece732c695a894dec29d1055",
+  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.5.0-1795928539-dcf295b/VORTEX_PRO_OPTIMIZER.exe",
+  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.5.0-1795928539-dcf295b/VORTEX_PRO_SETUP.exe",
+  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.5.0-1795928539-dcf295b/vortex_modules.vpx",
+  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.5.0-1795928539-dcf295b"
 }
