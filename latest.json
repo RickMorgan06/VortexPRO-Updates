@@ -1,0 +1,16 @@
+{
+  "version": "2.5.0",
+  "commitSha": "7c77d857aa9615ee8e2c5f64882f5ec8489ca5b2",
+  "shortSha": "7c77d85",
+  "commitEpoch": 1795927437,
+  "commitMessage": "VORTEX PRO v2.5.0: planos com terminal unificado e autoatualizacao por commit",
+  "commitAuthor": "Jaderson",
+  "commitDate": "2026-11-29T01:43:57-03:00",
+  "releaseTag": "v2.5.0-1795927437-7c77d85",
+  "exeSha256": "c227259d5aca36e2fb40126737a373191d3078343be0546b9f178c5585095981",
+  "modulesSha256": "11a6bd56eb49c18e32ef094946f88ff27a8edcc7a5581c664969e8decc848587",
+  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.5.0-1795927437-7c77d85/VORTEX_PRO_OPTIMIZER.exe",
+  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.5.0-1795927437-7c77d85/VORTEX_PRO_SETUP.exe",
+  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.5.0-1795927437-7c77d85/vortex_modules.vpx",
+  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.5.0-1795927437-7c77d85"
+}
