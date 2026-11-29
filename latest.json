@@ -1,16 +1,16 @@
 {
   "version": "2.5.0",
-  "commitSha": "dcf295bcae17020bd241872a0720a354c5609632",
-  "shortSha": "dcf295b",
-  "commitEpoch": 1795928539,
-  "commitMessage": "feat: exibir CPU e GPU juntos nos cards AMD e Intel quando ambos forem da mesma marca",
+  "commitSha": "61a692a85d9d2a31e27d6c620087ff8a74e4bb0f",
+  "shortSha": "61a692a",
+  "commitEpoch": 1795928886,
+  "commitMessage": "feat: adicionar GTA 6 com status Em breve na lista de jogos",
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-11-29T02:02:19-03:00",
-  "releaseTag": "v2.5.0-1795928539-dcf295b",
-  "exeSha256": "67525f8b623b7eb6c7fe5f46903484ae37411d48d24a5348fa9b1688b933cd5b",
-  "modulesSha256": "96bfa95eee85d6192d282e651eb4ff90b13aa2d2ece732c695a894dec29d1055",
-  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.5.0-1795928539-dcf295b/VORTEX_PRO_OPTIMIZER.exe",
-  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.5.0-1795928539-dcf295b/VORTEX_PRO_SETUP.exe",
-  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.5.0-1795928539-dcf295b/vortex_modules.vpx",
-  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.5.0-1795928539-dcf295b"
+  "commitDate": "2026-11-29T02:08:06-03:00",
+  "releaseTag": "v2.5.0-1795928886-61a692a",
+  "exeSha256": "a45e361bec3bc1a15bdee3b8c5022aca1e2a4c4898b33ed14d4074e6364a66f4",
+  "modulesSha256": "5003830f8b866ea88a582156d7fbac1686616b8891ee97a2cb6616867df9ecc9",
+  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.5.0-1795928886-61a692a/VORTEX_PRO_OPTIMIZER.exe",
+  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.5.0-1795928886-61a692a/VORTEX_PRO_SETUP.exe",
+  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.5.0-1795928886-61a692a/vortex_modules.vpx",
+  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.5.0-1795928886-61a692a"
 }
