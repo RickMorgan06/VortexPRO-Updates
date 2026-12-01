@@ -1,20 +1,20 @@
 {
-  "version": "2.6.47",
-  "commitSha": "1a98e6c4b568d62ef4c02344d4731f682758723a",
-  "shortSha": "1a98e6c",
-  "commitEpoch": 1796167154,
-  "commitMessage": "feat(v2.6.48): Vortex Suite PRO, Game Launcher PS5 tela cheia + capas HD, Benchmark semanal, blindagem Windows e aba Sobre",
+  "version": "2.6.48",
+  "commitSha": "f9d32e2efb6089b992f06811e69cf868dcb0931e",
+  "shortSha": "f9d32e2",
+  "commitEpoch": 1796167524,
+  "commitMessage": "feat(v2.6.48): botao Atualizar Todos em fila no Atualizador de Apps + versao 2.6.48 no auto-release",
   "changelog": [
-    "feat(v2.6.48): Vortex Suite PRO, Game Launcher PS5 tela cheia + capas HD, Benchmark semanal, blindagem Windows e aba Sobre"
+    "feat(v2.6.48): botao Atualizar Todos em fila no Atualizador de Apps + versao 2.6.48 no auto-release"
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-01T20:19:14-03:00",
-  "releaseTag": "v2.6.47-1796167154-1a98e6c",
-  "exeSha256": "edfe44cfb99484676e1063d64b4aba548bf4f2144b6a57a7048b4582da04c26a",
-  "setupSha256": "c4ee3b6b71e2af02864961764bd830abc4e330761b39b8a70e0ce125ef9361b5",
-  "modulesSha256": "90c91f5cefc971c1a121a053b4c4a73721a7a1d39c427fe7002432654711d2fb",
-  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.47-1796167154-1a98e6c/VORTEX_PRO_OPTIMIZER.exe",
-  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.47-1796167154-1a98e6c/VORTEX_PRO_SETUP.exe",
-  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.47-1796167154-1a98e6c/vortex_modules.vpx",
-  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.6.47-1796167154-1a98e6c"
+  "commitDate": "2026-12-01T20:25:24-03:00",
+  "releaseTag": "v2.6.48-1796167524-f9d32e2",
+  "exeSha256": "23fe46b091ab10700a608c165e13ae5cd89f111ab97191ca5e382dc5902b0eb5",
+  "setupSha256": "f0813b8bb992774152f0511872d7a68b5a65399313bc9947343f6448b4f2a0b6",
+  "modulesSha256": "6d6efdaa839db25056abcb98004ea05c67520716d67db52811b38710a4b640ec",
+  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.48-1796167524-f9d32e2/VORTEX_PRO_OPTIMIZER.exe",
+  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.48-1796167524-f9d32e2/VORTEX_PRO_SETUP.exe",
+  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.48-1796167524-f9d32e2/vortex_modules.vpx",
+  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.6.48-1796167524-f9d32e2"
 }
