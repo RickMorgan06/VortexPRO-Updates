@@ -1,20 +1,20 @@
 {
-  "version": "2.6.53",
-  "commitSha": "691f6a5e45ab55602f18b05e56610c0e861c98f4",
-  "shortSha": "691f6a5",
-  "commitEpoch": 1796251847,
-  "commitMessage": "fix(v2.6.53): Corrige layout da Central de Atualizacao e bloqueia trial 7 dias apos uso de conta  - Central de Atualizacao corrigida com CSS Grid explicito, altura controlada e rodape Atualizar Agora sempre visivel - Bloqueia novo trial de 7 dias ao clicar Skip em PCs que ja fizeram login em uma conta VORTEX (vai direto para FREE) - Substitui builds anteriores com correcao completa v2.6.53",
+  "version": "2.6.54",
+  "commitSha": "3f720461b45c1e23a3b01dbadc2f56dda2c0c5d9",
+  "shortSha": "3f72046",
+  "commitEpoch": 1796252163,
+  "commitMessage": "feat(v2.6.54): Card de criar conta centralizado sem rolagem e ajustes finais de UI  - Tela de criacao de conta (Onboarding) redesenhada para caber 100% centralizada na tela sem rolagem - Botoes Google e Discord lado a lado com layout mais limpo e compacto - Central de Atualizacao AAA com progresso ao vivo e rodape sempre visivel",
   "changelog": [
-    "fix(v2.6.53): Corrige layout da Central de Atualizacao e bloqueia trial 7 dias apos uso de conta  - Central de Atualizacao corrigida com CSS Grid explicito, altura controlada e rodape Atualizar Agora sempre visivel - Bloqueia novo trial de 7 dias ao clicar Skip em PCs que ja fizeram login em uma conta VORTEX (vai direto para FREE) - Substitui builds anteriores com correcao completa v2.6.53"
+    "feat(v2.6.54): Card de criar conta centralizado sem rolagem e ajustes finais de UI  - Tela de criacao de conta (Onboarding) redesenhada para caber 100% centralizada na tela sem rolagem - Botoes Google e Discord lado a lado com layout mais limpo e compacto - Central de Atualizacao AAA com progresso ao vivo e rodape sempre visivel"
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-02T19:50:47-03:00",
-  "releaseTag": "v2.6.53-1796251847-691f6a5",
-  "exeSha256": "63d0d5c9066c89d83c348558d003ba818e970068a8fcce03b28a02c528d83ce1",
-  "setupSha256": "5b44c74a105c1bab1d9cf44ec24ab7a98c9544ca0de04c490607ecebc6c9a6ae",
-  "modulesSha256": "8dbf36155bb16f29bc0c5636f6975873c74fe52b170c861e2a60dcc4df8fbc24",
-  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.53-1796251847-691f6a5/VORTEX_PRO_OPTIMIZER.exe",
-  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.53-1796251847-691f6a5/VORTEX_PRO_SETUP.exe",
-  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.53-1796251847-691f6a5/vortex_modules.vpx",
-  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.6.53-1796251847-691f6a5"
+  "commitDate": "2026-12-02T19:56:03-03:00",
+  "releaseTag": "v2.6.54-1796252163-3f72046",
+  "exeSha256": "3735c2587b7b93f52900c2ac11bf7caa818ab0c1a98e70ce7ff906dd23c8ea75",
+  "setupSha256": "cfbddaa82d73fea32ba41262f3a2e5685d2902a5989a9431ffac36aed27660fc",
+  "modulesSha256": "006173a031629f64ca9806fcdc5746b4c0f845cf5bd106d229c7f9b124234e62",
+  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.54-1796252163-3f72046/VORTEX_PRO_OPTIMIZER.exe",
+  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.54-1796252163-3f72046/VORTEX_PRO_SETUP.exe",
+  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.54-1796252163-3f72046/vortex_modules.vpx",
+  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.6.54-1796252163-3f72046"
 }
