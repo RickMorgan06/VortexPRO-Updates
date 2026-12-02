@@ -1,20 +1,20 @@
 {
-  "version": "2.6.57",
-  "commitSha": "7e1c5e46951b0d57658ebd88771a52dbb8eb7800",
-  "shortSha": "7e1c5e4",
-  "commitEpoch": 1796253408,
-  "commitMessage": "feat(v2.6.57): Tipografia fina padronizada no card de criar conta e build v2.6.57  - Padronizada tipografia e tamanhos de fonte do card de criacao de conta com a tela de Configuracoes - Mantido logo VORTEX PRO no cabecalho e layout centralizado sem rolagem - Atualizacoes incrementais leves sem re-download desnecessario de modulos",
+  "version": "2.6.58",
+  "commitSha": "36dbe78d71d4a0ee317c30a321f6895ed79bc900",
+  "shortSha": "36dbe78",
+  "commitEpoch": 1796254159,
+  "commitMessage": "feat(v2.6.58): Login exclusivo Google/Discord, redirecionamento direto ao Dashboard e card nativo de atualizacao  - Desativado temporariamente cadastro por e-mail/senha, deixando apenas Continuar com Google e Continuar com Discord - Login/cadastro redireciona direto para o Dashboard (sem abrir Minha Conta automaticamente) - Bloqueado popup grande de atualizacao, usando apenas o card flutuante nativo do sistema",
   "changelog": [
-    "feat(v2.6.57): Tipografia fina padronizada no card de criar conta e build v2.6.57  - Padronizada tipografia e tamanhos de fonte do card de criacao de conta com a tela de Configuracoes - Mantido logo VORTEX PRO no cabecalho e layout centralizado sem rolagem - Atualizacoes incrementais leves sem re-download desnecessario de modulos"
+    "feat(v2.6.58): Login exclusivo Google/Discord, redirecionamento direto ao Dashboard e card nativo de atualizacao  - Desativado temporariamente cadastro por e-mail/senha, deixando apenas Continuar com Google e Continuar com Discord - Login/cadastro redireciona direto para o Dashboard (sem abrir Minha Conta automaticamente) - Bloqueado popup grande de atualizacao, usando apenas o card flutuante nativo do sistema"
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-02T20:16:48-03:00",
-  "releaseTag": "v2.6.57-1796253408-7e1c5e4",
-  "exeSha256": "4739144a22507121a0461e375ef5b2e1dc2ef7ed21c5645e9871c8513273ac5b",
-  "setupSha256": "a3d8981130b7c2ca1901781068a53c169cd28502d36aeaff5a51a2819126f9d9",
+  "commitDate": "2026-12-02T20:29:19-03:00",
+  "releaseTag": "v2.6.58-1796254159-36dbe78",
+  "exeSha256": "5f74226d0267837993e845a4be4205377cede57914f7a01559ebc817e0fc96d4",
+  "setupSha256": "39543161aa0fcd11ab7821ae074d4c515be544e012a6523018cbca62b6f2ef80",
   "modulesSha256": "94ce97fe2b95b3775b0435673a1729eefeadb3d76b1e82fad50c7a6fb9e64939",
-  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.57-1796253408-7e1c5e4/VORTEX_PRO_OPTIMIZER.exe",
-  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.57-1796253408-7e1c5e4/VORTEX_PRO_SETUP.exe",
-  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.57-1796253408-7e1c5e4/vortex_modules.vpx",
-  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.6.57-1796253408-7e1c5e4"
+  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.58-1796254159-36dbe78/VORTEX_PRO_OPTIMIZER.exe",
+  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.58-1796254159-36dbe78/VORTEX_PRO_SETUP.exe",
+  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.58-1796254159-36dbe78/vortex_modules.vpx",
+  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.6.58-1796254159-36dbe78"
 }
