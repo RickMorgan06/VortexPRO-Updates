@@ -1,20 +1,20 @@
 {
-  "version": "2.6.56",
-  "commitSha": "5a40aacb0393283087736f6b52405ef5614728ef",
-  "shortSha": "5a40aac",
-  "commitEpoch": 1796253030,
-  "commitMessage": "feat(v2.6.56): Atualizacoes incrementais leves (skip 600MB), card de conta com logo e notificacao nativa limpa  - Criptografia deterministica (HMAC-SHA256 IV) nos cofres .vpx para pular download de 600MB de vortex_modules.vpx quando nao houver alteracao - Card de criacao de conta com logo oficial VORTEX PRO no cabecalho - Atualizacao direta pelo card flutuante nativo com progresso ao vivo e changelog limpo",
+  "version": "2.6.57",
+  "commitSha": "7e1c5e46951b0d57658ebd88771a52dbb8eb7800",
+  "shortSha": "7e1c5e4",
+  "commitEpoch": 1796253408,
+  "commitMessage": "feat(v2.6.57): Tipografia fina padronizada no card de criar conta e build v2.6.57  - Padronizada tipografia e tamanhos de fonte do card de criacao de conta com a tela de Configuracoes - Mantido logo VORTEX PRO no cabecalho e layout centralizado sem rolagem - Atualizacoes incrementais leves sem re-download desnecessario de modulos",
   "changelog": [
-    "feat(v2.6.56): Atualizacoes incrementais leves (skip 600MB), card de conta com logo e notificacao nativa limpa  - Criptografia deterministica (HMAC-SHA256 IV) nos cofres .vpx para pular download de 600MB de vortex_modules.vpx quando nao houver alteracao - Card de criacao de conta com logo oficial VORTEX PRO no cabecalho - Atualizacao direta pelo card flutuante nativo com progresso ao vivo e changelog limpo"
+    "feat(v2.6.57): Tipografia fina padronizada no card de criar conta e build v2.6.57  - Padronizada tipografia e tamanhos de fonte do card de criacao de conta com a tela de Configuracoes - Mantido logo VORTEX PRO no cabecalho e layout centralizado sem rolagem - Atualizacoes incrementais leves sem re-download desnecessario de modulos"
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-02T20:10:30-03:00",
-  "releaseTag": "v2.6.56-1796253030-5a40aac",
-  "exeSha256": "cf9633cfb38e09f1746244e0d97df71cd93d12166bb8bba84820a8730ceedd55",
-  "setupSha256": "138a6c3337f342c18cfca0fd5381ff24da9e2e00a6c36e288a59e83b5bce6b99",
+  "commitDate": "2026-12-02T20:16:48-03:00",
+  "releaseTag": "v2.6.57-1796253408-7e1c5e4",
+  "exeSha256": "4739144a22507121a0461e375ef5b2e1dc2ef7ed21c5645e9871c8513273ac5b",
+  "setupSha256": "a3d8981130b7c2ca1901781068a53c169cd28502d36aeaff5a51a2819126f9d9",
   "modulesSha256": "94ce97fe2b95b3775b0435673a1729eefeadb3d76b1e82fad50c7a6fb9e64939",
-  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.56-1796253030-5a40aac/VORTEX_PRO_OPTIMIZER.exe",
-  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.56-1796253030-5a40aac/VORTEX_PRO_SETUP.exe",
-  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.56-1796253030-5a40aac/vortex_modules.vpx",
-  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.6.56-1796253030-5a40aac"
+  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.57-1796253408-7e1c5e4/VORTEX_PRO_OPTIMIZER.exe",
+  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.57-1796253408-7e1c5e4/VORTEX_PRO_SETUP.exe",
+  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.57-1796253408-7e1c5e4/vortex_modules.vpx",
+  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.6.57-1796253408-7e1c5e4"
 }
