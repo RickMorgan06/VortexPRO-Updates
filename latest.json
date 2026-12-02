@@ -1,20 +1,20 @@
 {
-  "version": "2.6.51",
-  "commitSha": "d1f6049e3c8393834d71eb15123625c26cee062a",
-  "shortSha": "d1f6049",
-  "commitEpoch": 1796251393,
-  "commitMessage": "feat(v2.6.51): Nova Central de Atualizacao AAA, Trial 7 Dias PRO anti-burla, Planos neon dinamico e Minha Conta completa  - Nova Central de Atualizacao AAA com progresso ao vivo e 3 etapas visuais - Periodo de 7 dias gratis no VORTEX PRO com validacao online Cloudflare e protecao anti-burla (relogio e offline) - Novo hub Minha Conta em tela cheia com contador regressivo de 90 dias PRO Beta, PCs vinculados, historico semanal e backups na nuvem - Integracao de conta Supabase (Google, Discord, E-mail/Nickname, Senha e 2FA) via proxy seguro Cloudflare - Planos VORTEX PRO com borda neon animada na cor do tema destacando o plano atual e integracao Kiwify - Sistema VORTEX FREE (verde neon) vs PRO com reversao automatica ao desinstalar ou encerrar plano mantendo backups seguros - Nova aba Sobre limpa e correcao de sobreposicao nas configuracoes",
+  "version": "2.6.52",
+  "commitSha": "3e665f99240079f17565f1e6f36b0bc93dfde4b6",
+  "shortSha": "3e665f9",
+  "commitEpoch": 1796251662,
+  "commitMessage": "feat(v2.6.52): Move Analisador de Tela Azul (BSOD) para Utilitarios do Windows e limpa botao de teste  - Analisador de Tela Azul (BSOD) & Crashes movido de Gamer PRO para VORTEX Suite PRO > Utilitarios do Windows - Removido botao e atalho de teste da tela de atualizacao para versao final limpa - Versao atualizada para v2.6.52",
   "changelog": [
-    "feat(v2.6.51): Nova Central de Atualizacao AAA, Trial 7 Dias PRO anti-burla, Planos neon dinamico e Minha Conta completa  - Nova Central de Atualizacao AAA com progresso ao vivo e 3 etapas visuais - Periodo de 7 dias gratis no VORTEX PRO com validacao online Cloudflare e protecao anti-burla (relogio e offline) - Novo hub Minha Conta em tela cheia com contador regressivo de 90 dias PRO Beta, PCs vinculados, historico semanal e backups na nuvem - Integracao de conta Supabase (Google, Discord, E-mail/Nickname, Senha e 2FA) via proxy seguro Cloudflare - Planos VORTEX PRO com borda neon animada na cor do tema destacando o plano atual e integracao Kiwify - Sistema VORTEX FREE (verde neon) vs PRO com reversao automatica ao desinstalar ou encerrar plano mantendo backups seguros - Nova aba Sobre limpa e correcao de sobreposicao nas configuracoes"
+    "feat(v2.6.52): Move Analisador de Tela Azul (BSOD) para Utilitarios do Windows e limpa botao de teste  - Analisador de Tela Azul (BSOD) & Crashes movido de Gamer PRO para VORTEX Suite PRO > Utilitarios do Windows - Removido botao e atalho de teste da tela de atualizacao para versao final limpa - Versao atualizada para v2.6.52"
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-02T19:43:13-03:00",
-  "releaseTag": "v2.6.51-1796251393-d1f6049",
-  "exeSha256": "3a1b4538120a7a1b4f9e9732bcb3cf56f617e30cb7082f1b36eea3084e5891f7",
-  "setupSha256": "c0e3231a0804c07487dfcf9ebc27c0a3ea5d2b8bbf720d40425b7eef31f3faef",
-  "modulesSha256": "54635dc8dde2e649682e82f3a5d44f345ac439e5d5dbef58074b69060318c93a",
-  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.51-1796251393-d1f6049/VORTEX_PRO_OPTIMIZER.exe",
-  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.51-1796251393-d1f6049/VORTEX_PRO_SETUP.exe",
-  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.51-1796251393-d1f6049/vortex_modules.vpx",
-  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.6.51-1796251393-d1f6049"
+  "commitDate": "2026-12-02T19:47:42-03:00",
+  "releaseTag": "v2.6.52-1796251662-3e665f9",
+  "exeSha256": "f059a47a97b6089f8ee3d981e79c34be124142f4d538c3e1aed2f8fd09335644",
+  "setupSha256": "92b1d32c6f2a93aa12669f78512b90fcf6570a0c407e023844aa5e4350065b08",
+  "modulesSha256": "405c5e1d5178da2bb3776468da530eef552925f51d07fec4170cc346ab72345d",
+  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.52-1796251662-3e665f9/VORTEX_PRO_OPTIMIZER.exe",
+  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.52-1796251662-3e665f9/VORTEX_PRO_SETUP.exe",
+  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.52-1796251662-3e665f9/vortex_modules.vpx",
+  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.6.52-1796251662-3e665f9"
 }
