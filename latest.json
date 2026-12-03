@@ -1,20 +1,20 @@
 {
-  "version": "2.6.66",
-  "commitSha": "e228d83c06c62935c4acfab91e1260f558e85e2e",
-  "shortSha": "e228d83",
-  "commitEpoch": 1796263107,
-  "commitMessage": "feat(v2.6.66): Perfil acustico Warzone Passos Pro (filtra explosoes <165Hz) e whitelist por jogo especifico",
+  "version": "2.6.67",
+  "commitSha": "b3035dccf0aaaab2fddea257d95c76ca11e2feca",
+  "shortSha": "b3035dc",
+  "commitEpoch": 1796263348,
+  "commitMessage": "fix(v2.6.67): Corrige sobreposicao do botao ATUALIZAR sobre Formacao e Apps no header em 1280px",
   "changelog": [
-    "feat(v2.6.66): Perfil acustico Warzone Passos Pro (filtra explosoes <165Hz) e whitelist por jogo especifico"
+    "fix(v2.6.67): Corrige sobreposicao do botao ATUALIZAR sobre Formacao e Apps no header em 1280px"
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-02T22:58:27-03:00",
-  "releaseTag": "v2.6.66-1796263107-e228d83",
-  "exeSha256": "0507bd3011e5828c0fe16f2047b761e9a3b425947f2f97d580dca573e0f5e222",
-  "setupSha256": "90f8c3473b40f2ab64658f0b1d24cfaa56b118bfaeec07627fa659df32c44ffc",
+  "commitDate": "2026-12-02T23:02:28-03:00",
+  "releaseTag": "v2.6.67-1796263348-b3035dc",
+  "exeSha256": "5c734ac4649589b8b02858df2e4220b05d7ddf4cf9d3a6d06acf32d126ef38ee",
+  "setupSha256": "379cdaa21842d3333aa964068faf30079827fcb3f231704e12516b0120f229bf",
   "modulesSha256": "94ce97fe2b95b3775b0435673a1729eefeadb3d76b1e82fad50c7a6fb9e64939",
-  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.66-1796263107-e228d83/VORTEX_PRO_OPTIMIZER.exe",
-  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.66-1796263107-e228d83/VORTEX_PRO_SETUP.exe",
-  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.66-1796263107-e228d83/vortex_modules.vpx",
-  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.6.66-1796263107-e228d83"
+  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.67-1796263348-b3035dc/VORTEX_PRO_OPTIMIZER.exe",
+  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.67-1796263348-b3035dc/VORTEX_PRO_SETUP.exe",
+  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.67-1796263348-b3035dc/vortex_modules.vpx",
+  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.6.67-1796263348-b3035dc"
 }
