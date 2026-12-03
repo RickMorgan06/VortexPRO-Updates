@@ -1,24 +1,21 @@
 {
-    "version":  "2.6.86",
-    "commitSha":  "69103d62c8405783d6c6e6842a53ed3c61642a1a",
-    "shortSha":  "69103d6",
-    "commitEpoch":  1796338860,
-    "commitMessage":  "Novo Menu Flutuante VÓRTEX Vermelho (#FF2438) padrão para NVIDIA e AMD, com logo do Vórtex\nMenu 100% traduzido acompanhando o idioma do sistema (Português / Inglês / Espanhol)\nSwitches capsulares e sliders personalizados com trilha e progresso em vermelho\nBarra de rolagem ultrafina preta+vermelha sem setas + botões rápidos de Gerador de Quadros, Teste F6 e Restaurar Padrão\nCorreção do rodapé \u0027Aplicar e Fechar\u0027 sem cortes e todas as correções da v2.6.85 (Updater + OptiScaler_DLSSNR v0.2.0)",
+    "version":  "2.6.87",
+    "commitSha":  "fd2478a4e55d22bca78c59231b12c7bc9e007504",
+    "shortSha":  "fd2478a",
+    "commitEpoch":  1796339288,
+    "commitMessage":  "Limpeza visual: pílula única de 5 estrelas com legenda \u0027Vote no GitHub\u0027 somente na barra superior das Configurações\nMenu Flutuante VÓRTEX Vermelho (#FF2438) padrão para NVIDIA e AMD em Português + correção do verificador de atualização",
     "changelog":  [
-                      "Novo Menu Flutuante VÓRTEX Vermelho (#FF2438) padrão para NVIDIA e AMD, com logo do Vórtex",
-                      "Menu 100% traduzido acompanhando o idioma do sistema (Português / Inglês / Espanhol)",
-                      "Switches capsulares e sliders personalizados com trilha e progresso em vermelho",
-                      "Barra de rolagem ultrafina preta+vermelha sem setas + botões rápidos de Gerador de Quadros, Teste F6 e Restaurar Padrão",
-                      "Correção do rodapé \u0027Aplicar e Fechar\u0027 sem cortes e todas as correções da v2.6.85 (Updater + OptiScaler_DLSSNR v0.2.0)"
+                      "Limpeza visual: pílula única de 5 estrelas com legenda \u0027Vote no GitHub\u0027 somente na barra superior das Configurações",
+                      "Menu Flutuante VÓRTEX Vermelho (#FF2438) padrão para NVIDIA e AMD em Português + correção do verificador de atualização"
                   ],
     "commitAuthor":  "RickMorgan",
-    "commitDate":  "2026-12-03T20:04:32-03:00",
-    "releaseTag":  "v2.6.86-1796338860-69103d6",
-    "exeSha256":  "ab37af7084bb19a4816885b43ae0785d856b841352e48d3ea4aafd1c4acda92c",
-    "setupSha256":  "6f41fa8ac1c07d894212161c20a282223589fbce78e208a3a82baf9c5a12a663",
+    "commitDate":  "2026-12-03T20:08:08-03:00",
+    "releaseTag":  "v2.6.87-1796339288-fd2478a",
+    "exeSha256":  "b075be712639977cd518254f6bbea7222a207702b7810c98452d81f150538504",
+    "setupSha256":  "e46fd59bf347094cfba866df1c9f2acac68de011cd1bb0f5ce43be430065080d",
     "modulesSha256":  "2a671b7903ed11d7ec689c70186094e7787fe6e4d038679e2d6eb3eb5632832e",
-    "downloadUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.86-1796338860-69103d6/VortexPROSetup.exe",
-    "setupUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.86-1796338860-69103d6/VortexPROSetup.exe",
+    "downloadUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.87-1796339288-fd2478a/VortexPROSetup.exe",
+    "setupUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.87-1796339288-fd2478a/VortexPROSetup.exe",
     "modulesUrl":  "",
-    "releaseUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v2.6.86-1796338860-69103d6"
+    "releaseUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v2.6.87-1796339288-fd2478a"
 }
