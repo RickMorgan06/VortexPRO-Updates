@@ -1,21 +1,21 @@
 {
-    "version":  "2.6.87",
-    "commitSha":  "fd2478a4e55d22bca78c59231b12c7bc9e007504",
-    "shortSha":  "fd2478a",
-    "commitEpoch":  1796339288,
-    "commitMessage":  "Limpeza visual: pílula única de 5 estrelas com legenda \u0027Vote no GitHub\u0027 somente na barra superior das Configurações\nMenu Flutuante VÓRTEX Vermelho (#FF2438) padrão para NVIDIA e AMD em Português + correção do verificador de atualização",
+    "version":  "2.6.88",
+    "commitSha":  "093591568fea5dbd049f719ea5f2f3d6854a7627",
+    "shortSha":  "0935915",
+    "commitEpoch":  1796339835,
+    "commitMessage":  "Menu Flutuante VÓRTEX (Home / Ctrl+Shift+U) agora usa janela WS_EX_NOACTIVATE: sobrepõe o jogo sem roubar foco e sem minimizar em Janela Sem Bordas.\nReShade + RenoDX-DLSSNR isolado em Ctrl+Shift+F11 (efeitos no End, painel OptiScaler no Insert).",
     "changelog":  [
-                      "Limpeza visual: pílula única de 5 estrelas com legenda \u0027Vote no GitHub\u0027 somente na barra superior das Configurações",
-                      "Menu Flutuante VÓRTEX Vermelho (#FF2438) padrão para NVIDIA e AMD em Português + correção do verificador de atualização"
+                      "Menu Flutuante VÓRTEX (Home / Ctrl+Shift+U) agora usa janela WS_EX_NOACTIVATE: sobrepõe o jogo sem roubar foco e sem minimizar em Janela Sem Bordas.",
+                      "ReShade + RenoDX-DLSSNR isolado em Ctrl+Shift+F11 (efeitos no End, painel OptiScaler no Insert)."
                   ],
     "commitAuthor":  "RickMorgan",
-    "commitDate":  "2026-12-03T20:08:08-03:00",
-    "releaseTag":  "v2.6.87-1796339288-fd2478a",
-    "exeSha256":  "b075be712639977cd518254f6bbea7222a207702b7810c98452d81f150538504",
-    "setupSha256":  "e46fd59bf347094cfba866df1c9f2acac68de011cd1bb0f5ce43be430065080d",
+    "commitDate":  "2026-12-03T20:17:15-03:00",
+    "releaseTag":  "v2.6.88-1796339835-0935915",
+    "exeSha256":  "262b3da05577e78dfcaf696673451df57493d78874bf877038dbf5c593f5d190",
+    "setupSha256":  "20bb20bc5f60d244caf3c2ffcaa66c648f0b3e73ed2b7125b4cf7736d7f72fba",
     "modulesSha256":  "2a671b7903ed11d7ec689c70186094e7787fe6e4d038679e2d6eb3eb5632832e",
-    "downloadUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.87-1796339288-fd2478a/VortexPROSetup.exe",
-    "setupUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.87-1796339288-fd2478a/VortexPROSetup.exe",
+    "downloadUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.88-1796339835-0935915/VortexPROSetup.exe",
+    "setupUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.88-1796339835-0935915/VortexPROSetup.exe",
     "modulesUrl":  "",
-    "releaseUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v2.6.87-1796339288-fd2478a"
+    "releaseUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v2.6.88-1796339835-0935915"
 }
