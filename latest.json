@@ -1,20 +1,20 @@
 {
-  "version": "2.6.73",
-  "commitSha": "94e0ebe833e1c0728756a350959215fa0ebb9b58",
-  "shortSha": "94e0ebe",
-  "commitEpoch": 1796265803,
-  "commitMessage": "v2.6.73: Add open saved replay clips folder button and Explorer handler",
+  "version": "2.6.74",
+  "commitSha": "5c564165d578debb5c3501677efadc968d5ee0fa",
+  "shortSha": "5c56416",
+  "commitEpoch": 1796266107,
+  "commitMessage": "v2.6.74: Show radar step/near visual preview directly without video bar",
   "changelog": [
-    "v2.6.73: Add open saved replay clips folder button and Explorer handler"
+    "v2.6.74: Show radar step/near visual preview directly without video bar"
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-02T23:43:23-03:00",
-  "releaseTag": "v2.6.73-1796265803-94e0ebe",
-  "exeSha256": "9685b251548b853233ae066eed3e16b0814e1f68a13cde0bcbc1aa2663e819f1",
-  "setupSha256": "70b744d493038715f3eac0ad56960d48644e883eb14ee92ab235ef985a43209b",
+  "commitDate": "2026-12-02T23:48:27-03:00",
+  "releaseTag": "v2.6.74-1796266107-5c56416",
+  "exeSha256": "06be075df308aa34fbd2c387193cb82b719e6c9f8279414db6b39733e7220e45",
+  "setupSha256": "cc5dca842813555518259b697c1b7e4e932fa508f8127fef90d3b48df3feea29",
   "modulesSha256": "94ce97fe2b95b3775b0435673a1729eefeadb3d76b1e82fad50c7a6fb9e64939",
-  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.73-1796265803-94e0ebe/VORTEX_PRO_OPTIMIZER.exe",
-  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.73-1796265803-94e0ebe/VORTEX_PRO_SETUP.exe",
-  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.73-1796265803-94e0ebe/vortex_modules.vpx",
-  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.6.73-1796265803-94e0ebe"
+  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.74-1796266107-5c56416/VORTEX_PRO_OPTIMIZER.exe",
+  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.74-1796266107-5c56416/VORTEX_PRO_SETUP.exe",
+  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.74-1796266107-5c56416/vortex_modules.vpx",
+  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.6.74-1796266107-5c56416"
 }
