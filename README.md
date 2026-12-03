@@ -10,6 +10,9 @@ Desenvolvido por **Jaderson Pereira**
 [![Baixar Instalador](https://img.shields.io/badge/Download-VORTEX__PRO__SETUP.exe-E50914?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/latest/download/VORTEX_PRO_SETUP.exe)
 [![Última Versão](https://img.shields.io/github/v/release/jmwinfo0-a11y/VortexPRO-Updates?style=for-the-badge&label=Vers%C3%A3o&color=111827)](https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/latest)
 [![Plataforma](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D6?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/latest)
+[![Deixe uma Star](https://img.shields.io/github/stars/jmwinfo0-a11y/VortexPRO-Updates?style=for-the-badge&label=Estrelas&color=F59E0B)](https://github.com/jmwinfo0-a11y/VortexPRO-Updates/stargazers)
+
+<sub>Curtiu o projeto? Clique no botão **⭐ Star** no topo da página para apoiar o desenvolvimento!</sub>
 
 [Baixar Instalador (SETUP)](https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/latest/download/VORTEX_PRO_SETUP.exe) • [Todas as Releases](https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases) • [Guia Rápido](#-instalação-e-atualização-automática)
 
