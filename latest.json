@@ -1,23 +1,24 @@
 {
-    "version":  "2.6.85",
-    "commitSha":  "55d2e04c268960979c9fee27b74451f804a9c3bb",
-    "shortSha":  "55d2e04",
-    "commitEpoch":  1796338464,
-    "commitMessage":  "Corrige travamento em \u0027Verificando...\u0027 na Central de Atualizações (UpdateGateService + ApplyGateAndNotify)\nCorrige NullReferenceException ao abrir \u0027Testar Menu Flutuante\u0027 do Vórtex Upscale\nCorrige configuração real do OptiScaler_DLSSNR v0.2.0 para AMD FSR 4.0.2 / INT8 + Frame Gen e NVIDIA DLSS 5\nEqualizer APO ao vivo no headset selecionado, tema RickMorgan e notificação \u0027Vote no nosso GitHub\u0027",
+    "version":  "2.6.86",
+    "commitSha":  "69103d62c8405783d6c6e6842a53ed3c61642a1a",
+    "shortSha":  "69103d6",
+    "commitEpoch":  1796338860,
+    "commitMessage":  "Novo Menu Flutuante VÓRTEX Vermelho (#FF2438) padrão para NVIDIA e AMD, com logo do Vórtex\nMenu 100% traduzido acompanhando o idioma do sistema (Português / Inglês / Espanhol)\nSwitches capsulares e sliders personalizados com trilha e progresso em vermelho\nBarra de rolagem ultrafina preta+vermelha sem setas + botões rápidos de Gerador de Quadros, Teste F6 e Restaurar Padrão\nCorreção do rodapé \u0027Aplicar e Fechar\u0027 sem cortes e todas as correções da v2.6.85 (Updater + OptiScaler_DLSSNR v0.2.0)",
     "changelog":  [
-                      "Corrige travamento em \u0027Verificando...\u0027 na Central de Atualizações (UpdateGateService + ApplyGateAndNotify)",
-                      "Corrige NullReferenceException ao abrir \u0027Testar Menu Flutuante\u0027 do Vórtex Upscale",
-                      "Corrige configuração real do OptiScaler_DLSSNR v0.2.0 para AMD FSR 4.0.2 / INT8 + Frame Gen e NVIDIA DLSS 5",
-                      "Equalizer APO ao vivo no headset selecionado, tema RickMorgan e notificação \u0027Vote no nosso GitHub\u0027"
+                      "Novo Menu Flutuante VÓRTEX Vermelho (#FF2438) padrão para NVIDIA e AMD, com logo do Vórtex",
+                      "Menu 100% traduzido acompanhando o idioma do sistema (Português / Inglês / Espanhol)",
+                      "Switches capsulares e sliders personalizados com trilha e progresso em vermelho",
+                      "Barra de rolagem ultrafina preta+vermelha sem setas + botões rápidos de Gerador de Quadros, Teste F6 e Restaurar Padrão",
+                      "Correção do rodapé \u0027Aplicar e Fechar\u0027 sem cortes e todas as correções da v2.6.85 (Updater + OptiScaler_DLSSNR v0.2.0)"
                   ],
     "commitAuthor":  "RickMorgan",
-    "commitDate":  "2026-12-03T19:54:24-03:00",
-    "releaseTag":  "v2.6.85-1796338464-55d2e04",
-    "exeSha256":  "3089a277837da099706c5ae57e79d5d5ec7d06b352b3d348105a91f56fce0bd9",
-    "setupSha256":  "b366d01cae3644f59e213e6d1248a73ff571a459b9f29c253e9b7e6c5e0a3891",
+    "commitDate":  "2026-12-03T20:04:32-03:00",
+    "releaseTag":  "v2.6.86-1796338860-69103d6",
+    "exeSha256":  "ab37af7084bb19a4816885b43ae0785d856b841352e48d3ea4aafd1c4acda92c",
+    "setupSha256":  "6f41fa8ac1c07d894212161c20a282223589fbce78e208a3a82baf9c5a12a663",
     "modulesSha256":  "2a671b7903ed11d7ec689c70186094e7787fe6e4d038679e2d6eb3eb5632832e",
-    "downloadUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.85-1796338464-55d2e04/VortexPROSetup.exe",
-    "setupUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.85-1796338464-55d2e04/VortexPROSetup.exe",
+    "downloadUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.86-1796338860-69103d6/VortexPROSetup.exe",
+    "setupUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.86-1796338860-69103d6/VortexPROSetup.exe",
     "modulesUrl":  "",
-    "releaseUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v2.6.85-1796338464-55d2e04"
+    "releaseUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v2.6.86-1796338860-69103d6"
 }
