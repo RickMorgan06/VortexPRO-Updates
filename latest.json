@@ -1,20 +1,24 @@
 {
-  "version": "2.6.76",
-  "commitSha": "b97c000eea8958e9d651e1446dbda228ff090c92",
-  "shortSha": "b97c000",
-  "commitEpoch": 1796268828,
-  "commitMessage": "v2.6.76: Fix 2FA, add DPAPI token protection, enable Email/recovery auth, cloud sync, and crisp 1:1 weekly chart",
-  "changelog": [
-    "v2.6.76: Fix 2FA, add DPAPI token protection, enable Email/recovery auth, cloud sync, and crisp 1:1 weekly chart"
-  ],
-  "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-03T00:33:48-03:00",
-  "releaseTag": "v2.6.76-1796268828-b97c000",
-  "exeSha256": "028848260a32dc0e40f2c7c087c56ff2c78538d20f8c813027bddb375a868226",
-  "setupSha256": "f254a9d89d1a3af6aec73ea4185c05dee12df583e3c29f743efc8a8cda70fe54",
-  "modulesSha256": "94ce97fe2b95b3775b0435673a1729eefeadb3d76b1e82fad50c7a6fb9e64939",
-  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.76-1796268828-b97c000/VORTEX_PRO_OPTIMIZER.exe",
-  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.76-1796268828-b97c000/VORTEX_PRO_SETUP.exe",
-  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.76-1796268828-b97c000/vortex_modules.vpx",
-  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.6.76-1796268828-b97c000"
+    "version":  "2.6.83",
+    "commitSha":  "b97c000eea8958e9d651e1446dbda228ff090c92",
+    "shortSha":  "b97c000",
+    "commitEpoch":  1796337192,
+    "commitMessage":  "Equalizer APO ao vivo no headset selecionado (Módulo 10) + instalação guiada em 1 clique\nNotificação periódica \u0027Vote no nosso GitHub\u0027 e estrelas pulsantes movidas para Sobre e cabeçalho das Configurações\nIdentidade visual atualizada para RickMorgan em todo o aplicativo, instalador, desinstalador e README\nCanal oficial de atualizações e downloads DLSS 5 unificado em RickMorgan06/VortexPRO-Updates\nPacote OptiScaler_DLSSNR v0.2.0 + DLSS 5 NR + Presets Headset x Jogo integrados",
+    "changelog":  [
+                      "Equalizer APO ao vivo no headset selecionado (Módulo 10) + instalação guiada em 1 clique",
+                      "Notificação periódica \u0027Vote no nosso GitHub\u0027 e estrelas pulsantes movidas para Sobre e cabeçalho das Configurações",
+                      "Identidade visual atualizada para RickMorgan em todo o aplicativo, instalador, desinstalador e README",
+                      "Canal oficial de atualizações e downloads DLSS 5 unificado em RickMorgan06/VortexPRO-Updates",
+                      "Pacote OptiScaler_DLSSNR v0.2.0 + DLSS 5 NR + Presets Headset x Jogo integrados"
+                  ],
+    "commitAuthor":  "RickMorgan",
+    "commitDate":  "2026-12-03T19:35:20-03:00",
+    "releaseTag":  "v2.6.83-1796337192-b97c000",
+    "exeSha256":  "fe17c29f5dbaeca208303d2480e23973f354c4dd9373fec6892b87638287c40f",
+    "setupSha256":  "f5aef0f0f743b780f50c199015d3452f34258a990cad850b48e19c73624fdbb6",
+    "modulesSha256":  "2a671b7903ed11d7ec689c70186094e7787fe6e4d038679e2d6eb3eb5632832e",
+    "downloadUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.83-1796337192-b97c000/VortexPROSetup.exe",
+    "setupUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.83-1796337192-b97c000/VortexPROSetup.exe",
+    "modulesUrl":  "",
+    "releaseUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v2.6.83-1796337192-b97c000"
 }
