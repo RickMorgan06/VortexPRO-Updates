@@ -1,21 +1,21 @@
 {
-    "version":  "2.6.88",
-    "commitSha":  "093591568fea5dbd049f719ea5f2f3d6854a7627",
-    "shortSha":  "0935915",
-    "commitEpoch":  1796339835,
-    "commitMessage":  "Menu Flutuante VÓRTEX (Home / Ctrl+Shift+U) agora usa janela WS_EX_NOACTIVATE: sobrepõe o jogo sem roubar foco e sem minimizar em Janela Sem Bordas.\nReShade + RenoDX-DLSSNR isolado em Ctrl+Shift+F11 (efeitos no End, painel OptiScaler no Insert).",
+    "version":  "2.6.89",
+    "commitSha":  "1f54135a990cba0e25c41ded5db7627eb141c489",
+    "shortSha":  "1f54135",
+    "commitEpoch":  1796341108,
+    "commitMessage":  "Correção definitiva do ReShade ao ativar DLSS Frame Gen / OptiScaler FG: OptiScaler gerencia ReShade64.dll via LoadReShade=true + DisableOverlays=false + PreserveSwapChain=true.\nReShade.ini agora usa NoReloadOnInit=0 e preserva presets/caminhos de shaders mesmo quando o Frame Gen recria o SwapChain.",
     "changelog":  [
-                      "Menu Flutuante VÓRTEX (Home / Ctrl+Shift+U) agora usa janela WS_EX_NOACTIVATE: sobrepõe o jogo sem roubar foco e sem minimizar em Janela Sem Bordas.",
-                      "ReShade + RenoDX-DLSSNR isolado em Ctrl+Shift+F11 (efeitos no End, painel OptiScaler no Insert)."
+                      "Correção definitiva do ReShade ao ativar DLSS Frame Gen / OptiScaler FG: OptiScaler gerencia ReShade64.dll via LoadReShade=true + DisableOverlays=false + PreserveSwapChain=true.",
+                      "ReShade.ini agora usa NoReloadOnInit=0 e preserva presets/caminhos de shaders mesmo quando o Frame Gen recria o SwapChain."
                   ],
     "commitAuthor":  "RickMorgan",
-    "commitDate":  "2026-12-03T20:17:15-03:00",
-    "releaseTag":  "v2.6.88-1796339835-0935915",
-    "exeSha256":  "262b3da05577e78dfcaf696673451df57493d78874bf877038dbf5c593f5d190",
-    "setupSha256":  "20bb20bc5f60d244caf3c2ffcaa66c648f0b3e73ed2b7125b4cf7736d7f72fba",
+    "commitDate":  "2026-12-03T20:38:28-03:00",
+    "releaseTag":  "v2.6.89-1796341108-1f54135",
+    "exeSha256":  "161117bb1112a665d0394e750313768a514164212ca4c3aff2cd62260b2fee4a",
+    "setupSha256":  "1523f88f23085905d300176ccb624d764a2d308e02e219aefeb6ef6bf38c4244",
     "modulesSha256":  "2a671b7903ed11d7ec689c70186094e7787fe6e4d038679e2d6eb3eb5632832e",
-    "downloadUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.88-1796339835-0935915/VortexPROSetup.exe",
-    "setupUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.88-1796339835-0935915/VortexPROSetup.exe",
+    "downloadUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.89-1796341108-1f54135/VortexPROSetup.exe",
+    "setupUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.89-1796341108-1f54135/VortexPROSetup.exe",
     "modulesUrl":  "",
-    "releaseUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v2.6.88-1796339835-0935915"
+    "releaseUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v2.6.89-1796341108-1f54135"
 }
