@@ -1,20 +1,20 @@
 {
-  "version": "2.6.71",
-  "commitSha": "4d2c9cfcf5106f8b572a8a9b2b4ffd7b917450d6",
-  "shortSha": "4d2c9cf",
-  "commitEpoch": 1796264595,
-  "commitMessage": "ui(v2.6.71): Atalho Mira Central na aba Jogos, sub-abas centralizadas, guia Treino FPS, esquema visual Radar e card Replay aprimorado",
+  "version": "2.6.72",
+  "commitSha": "8ef205652d572a332bea091ab5bc7660ad1f0c8b",
+  "shortSha": "8ef2056",
+  "commitEpoch": 1796265289,
+  "commitMessage": "v2.6.72: Rebuild Radar and Replay cards side-by-side and fix unstyled white form fields",
   "changelog": [
-    "ui(v2.6.71): Atalho Mira Central na aba Jogos, sub-abas centralizadas, guia Treino FPS, esquema visual Radar e card Replay aprimorado"
+    "v2.6.72: Rebuild Radar and Replay cards side-by-side and fix unstyled white form fields"
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-02T23:23:15-03:00",
-  "releaseTag": "v2.6.71-1796264595-4d2c9cf",
-  "exeSha256": "356fd8b2906d4389ff06d025828a84b8c7e01416a3f6cde0b040d100c4de4a6e",
-  "setupSha256": "d724d026d4742aaf2467bdcdc050824c23f97e35e39fb9ebe7e2640cfa7e3833",
+  "commitDate": "2026-12-02T23:34:49-03:00",
+  "releaseTag": "v2.6.72-1796265289-8ef2056",
+  "exeSha256": "406fa74d1508fe882a084d50446aed33043897a3e78a4ed368dcde490ce88259",
+  "setupSha256": "440de34857a9fdf1d1697c302697c09112cd4cf54580dbcfa134054ae732efb8",
   "modulesSha256": "94ce97fe2b95b3775b0435673a1729eefeadb3d76b1e82fad50c7a6fb9e64939",
-  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.71-1796264595-4d2c9cf/VORTEX_PRO_OPTIMIZER.exe",
-  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.71-1796264595-4d2c9cf/VORTEX_PRO_SETUP.exe",
-  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.71-1796264595-4d2c9cf/vortex_modules.vpx",
-  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.6.71-1796264595-4d2c9cf"
+  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.72-1796265289-8ef2056/VORTEX_PRO_OPTIMIZER.exe",
+  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.72-1796265289-8ef2056/VORTEX_PRO_SETUP.exe",
+  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.72-1796265289-8ef2056/vortex_modules.vpx",
+  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.6.72-1796265289-8ef2056"
 }
