@@ -1,20 +1,20 @@
 {
-  "version": "2.6.75",
-  "commitSha": "c64959520a5cd10996d5013a1a40a34c675a8794",
-  "shortSha": "c649595",
-  "commitEpoch": 1796267776,
-  "commitMessage": "v2.6.75: Add 8-wide video thumbnail grid with hover trash delete and folder overflow CTA",
+  "version": "2.6.76",
+  "commitSha": "b97c000eea8958e9d651e1446dbda228ff090c92",
+  "shortSha": "b97c000",
+  "commitEpoch": 1796268828,
+  "commitMessage": "v2.6.76: Fix 2FA, add DPAPI token protection, enable Email/recovery auth, cloud sync, and crisp 1:1 weekly chart",
   "changelog": [
-    "v2.6.75: Add 8-wide video thumbnail grid with hover trash delete and folder overflow CTA"
+    "v2.6.76: Fix 2FA, add DPAPI token protection, enable Email/recovery auth, cloud sync, and crisp 1:1 weekly chart"
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-03T00:16:16-03:00",
-  "releaseTag": "v2.6.75-1796267776-c649595",
-  "exeSha256": "843d069259bfed398a8e6b74e3945a77a693fb182e2ef9ea3256fb610557e7d0",
-  "setupSha256": "bcb47da9401d363c4ce315a8661a322f11efaf3fbfaa71dbdffeba23d03179eb",
+  "commitDate": "2026-12-03T00:33:48-03:00",
+  "releaseTag": "v2.6.76-1796268828-b97c000",
+  "exeSha256": "028848260a32dc0e40f2c7c087c56ff2c78538d20f8c813027bddb375a868226",
+  "setupSha256": "f254a9d89d1a3af6aec73ea4185c05dee12df583e3c29f743efc8a8cda70fe54",
   "modulesSha256": "94ce97fe2b95b3775b0435673a1729eefeadb3d76b1e82fad50c7a6fb9e64939",
-  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.75-1796267776-c649595/VORTEX_PRO_OPTIMIZER.exe",
-  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.75-1796267776-c649595/VORTEX_PRO_SETUP.exe",
-  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.75-1796267776-c649595/vortex_modules.vpx",
-  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.6.75-1796267776-c649595"
+  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.76-1796268828-b97c000/VORTEX_PRO_OPTIMIZER.exe",
+  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.76-1796268828-b97c000/VORTEX_PRO_SETUP.exe",
+  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.76-1796268828-b97c000/vortex_modules.vpx",
+  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.6.76-1796268828-b97c000"
 }
