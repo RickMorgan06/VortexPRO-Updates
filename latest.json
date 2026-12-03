@@ -1,20 +1,20 @@
 {
-  "version": "2.6.58",
-  "commitSha": "36dbe78d71d4a0ee317c30a321f6895ed79bc900",
-  "shortSha": "36dbe78",
-  "commitEpoch": 1796254159,
-  "commitMessage": "feat(v2.6.58): Login exclusivo Google/Discord, redirecionamento direto ao Dashboard e card nativo de atualizacao  - Desativado temporariamente cadastro por e-mail/senha, deixando apenas Continuar com Google e Continuar com Discord - Login/cadastro redireciona direto para o Dashboard (sem abrir Minha Conta automaticamente) - Bloqueado popup grande de atualizacao, usando apenas o card flutuante nativo do sistema",
+  "version": "2.6.60",
+  "commitSha": "8658b4719496e81dd2240bef317005edfc1c113a",
+  "shortSha": "8658b47",
+  "commitEpoch": 1796259790,
+  "commitMessage": "feat(v2.6.60): Replay instantaneo em RAM/MP4, Radar de Audio + Modo Passos, Treino FPS, Limpador e Discos no Dashboard",
   "changelog": [
-    "feat(v2.6.58): Login exclusivo Google/Discord, redirecionamento direto ao Dashboard e card nativo de atualizacao  - Desativado temporariamente cadastro por e-mail/senha, deixando apenas Continuar com Google e Continuar com Discord - Login/cadastro redireciona direto para o Dashboard (sem abrir Minha Conta automaticamente) - Bloqueado popup grande de atualizacao, usando apenas o card flutuante nativo do sistema"
+    "feat(v2.6.60): Replay instantaneo em RAM/MP4, Radar de Audio + Modo Passos, Treino FPS, Limpador e Discos no Dashboard"
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-02T20:29:19-03:00",
-  "releaseTag": "v2.6.58-1796254159-36dbe78",
-  "exeSha256": "5f74226d0267837993e845a4be4205377cede57914f7a01559ebc817e0fc96d4",
-  "setupSha256": "39543161aa0fcd11ab7821ae074d4c515be544e012a6523018cbca62b6f2ef80",
+  "commitDate": "2026-12-02T22:03:10-03:00",
+  "releaseTag": "v2.6.60-1796259790-8658b47",
+  "exeSha256": "6b5e845b2a9187d39aa90e84c5954edd284f0df77e47abafaac1210dad73a9a6",
+  "setupSha256": "fa184c191c9810bccf6072594e5f6225990f845586a96d8c16471c98163350ca",
   "modulesSha256": "94ce97fe2b95b3775b0435673a1729eefeadb3d76b1e82fad50c7a6fb9e64939",
-  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.58-1796254159-36dbe78/VORTEX_PRO_OPTIMIZER.exe",
-  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.58-1796254159-36dbe78/VORTEX_PRO_SETUP.exe",
-  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.58-1796254159-36dbe78/vortex_modules.vpx",
-  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.6.58-1796254159-36dbe78"
+  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.60-1796259790-8658b47/VORTEX_PRO_OPTIMIZER.exe",
+  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.60-1796259790-8658b47/VORTEX_PRO_SETUP.exe",
+  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.60-1796259790-8658b47/vortex_modules.vpx",
+  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.6.60-1796259790-8658b47"
 }
