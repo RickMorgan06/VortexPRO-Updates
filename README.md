@@ -1,4 +1,4 @@
-# VORTEX PRO OPTIMIZER v2.6.83
+# VORTEX PRO OPTIMIZER v2.6.84
 
 Desenvolvido por **RickMorgan**.
 
