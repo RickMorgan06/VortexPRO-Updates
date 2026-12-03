@@ -1,20 +1,20 @@
 {
-  "version": "2.6.68",
-  "commitSha": "8b0bcf1000e18e2f71bbe07e66ef7f87bd866cda",
-  "shortSha": "8b0bcf1",
-  "commitEpoch": 1796263762,
-  "commitMessage": "feat(v2.6.68): Video demo no Radar, card Modo Passos Pro com 3 presets claros e correcao de altura no popup de atualizacao",
+  "version": "2.6.69",
+  "commitSha": "e2bda0c8cf4da31c1ed810e1f4cfc3b1c2fb2a9e",
+  "shortSha": "e2bda0c",
+  "commitEpoch": 1796264106,
+  "commitMessage": "fix(v2.6.69): Evita reinstalacao de versao desconhecida, permite atualizar apps selecionados e limpa atalhos novos na Area de Trabalho",
   "changelog": [
-    "feat(v2.6.68): Video demo no Radar, card Modo Passos Pro com 3 presets claros e correcao de altura no popup de atualizacao"
+    "fix(v2.6.69): Evita reinstalacao de versao desconhecida, permite atualizar apps selecionados e limpa atalhos novos na Area de Trabalho"
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-02T23:09:22-03:00",
-  "releaseTag": "v2.6.68-1796263762-8b0bcf1",
-  "exeSha256": "471e9cb7c5656f37d22edee6d15c97a83f30177625a74e164cb885dd740b83c3",
-  "setupSha256": "131ef6a85f110ece7e1d2a626d3cc5d8ff27bc2510266a203625ce9e37862392",
+  "commitDate": "2026-12-02T23:15:06-03:00",
+  "releaseTag": "v2.6.69-1796264106-e2bda0c",
+  "exeSha256": "eccc9ec9e00791875936d6bf7bea84666329a7f897c4fa6448a85d96c16fee59",
+  "setupSha256": "d2ebe4062bfbeef1a0c04b5f572fb6e971e55e6cbe65ce93195a011ebf72e37c",
   "modulesSha256": "94ce97fe2b95b3775b0435673a1729eefeadb3d76b1e82fad50c7a6fb9e64939",
-  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.68-1796263762-8b0bcf1/VORTEX_PRO_OPTIMIZER.exe",
-  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.68-1796263762-8b0bcf1/VORTEX_PRO_SETUP.exe",
-  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.68-1796263762-8b0bcf1/vortex_modules.vpx",
-  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.6.68-1796263762-8b0bcf1"
+  "downloadUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.69-1796264106-e2bda0c/VORTEX_PRO_OPTIMIZER.exe",
+  "setupUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.69-1796264106-e2bda0c/VORTEX_PRO_SETUP.exe",
+  "modulesUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/download/v2.6.69-1796264106-e2bda0c/vortex_modules.vpx",
+  "releaseUrl": "https://github.com/jmwinfo0-a11y/VortexPRO-Updates/releases/tag/v2.6.69-1796264106-e2bda0c"
 }
