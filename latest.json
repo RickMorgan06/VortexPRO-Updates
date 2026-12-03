@@ -1,23 +1,23 @@
 {
-    "version":  "2.6.84",
-    "commitSha":  "b97c000eea8958e9d651e1446dbda228ff090c92",
-    "shortSha":  "b97c000",
-    "commitEpoch":  1796337730,
-    "commitMessage":  "Corrige NullReferenceException ao abrir \u0027Testar Menu Flutuante\u0027 do Upscale no jogo\nCorrige chaves reais do OptiScaler_DLSSNR v0.2.0 para AMD FSR 4.0.2 / INT8 + Frame Gen (UpscalerIndex, Fsr4ForceModel, FsrAgilitySDKUpgrade, FGInput/FGOutput)\nCorrige config NVIDIA DLSS 5 (desativa AutoCapture em disco e preserva native Streamline/DLSS-NR)\nInclui todas as melhorias da v2.6.83 (Equalizer APO ao vivo, RickMorgan branding e Notificação GitHub)",
+    "version":  "2.6.85",
+    "commitSha":  "55d2e04c268960979c9fee27b74451f804a9c3bb",
+    "shortSha":  "55d2e04",
+    "commitEpoch":  1796338464,
+    "commitMessage":  "Corrige travamento em \u0027Verificando...\u0027 na Central de Atualizações (UpdateGateService + ApplyGateAndNotify)\nCorrige NullReferenceException ao abrir \u0027Testar Menu Flutuante\u0027 do Vórtex Upscale\nCorrige configuração real do OptiScaler_DLSSNR v0.2.0 para AMD FSR 4.0.2 / INT8 + Frame Gen e NVIDIA DLSS 5\nEqualizer APO ao vivo no headset selecionado, tema RickMorgan e notificação \u0027Vote no nosso GitHub\u0027",
     "changelog":  [
-                      "Corrige NullReferenceException ao abrir \u0027Testar Menu Flutuante\u0027 do Upscale no jogo",
-                      "Corrige chaves reais do OptiScaler_DLSSNR v0.2.0 para AMD FSR 4.0.2 / INT8 + Frame Gen (UpscalerIndex, Fsr4ForceModel, FsrAgilitySDKUpgrade, FGInput/FGOutput)",
-                      "Corrige config NVIDIA DLSS 5 (desativa AutoCapture em disco e preserva native Streamline/DLSS-NR)",
-                      "Inclui todas as melhorias da v2.6.83 (Equalizer APO ao vivo, RickMorgan branding e Notificação GitHub)"
+                      "Corrige travamento em \u0027Verificando...\u0027 na Central de Atualizações (UpdateGateService + ApplyGateAndNotify)",
+                      "Corrige NullReferenceException ao abrir \u0027Testar Menu Flutuante\u0027 do Vórtex Upscale",
+                      "Corrige configuração real do OptiScaler_DLSSNR v0.2.0 para AMD FSR 4.0.2 / INT8 + Frame Gen e NVIDIA DLSS 5",
+                      "Equalizer APO ao vivo no headset selecionado, tema RickMorgan e notificação \u0027Vote no nosso GitHub\u0027"
                   ],
     "commitAuthor":  "RickMorgan",
-    "commitDate":  "2026-12-03T19:42:10-03:00",
-    "releaseTag":  "v2.6.84-1796337730-b97c000",
-    "exeSha256":  "6a46f66aef6d9ac0b6e07b45d71abd3353927b1d78ecc65cb9be777c0f8a56f4",
-    "setupSha256":  "2984245947badb1289b138a8e00a1e2ed4fa507dcdbf7cf7772f511be5c3520f",
+    "commitDate":  "2026-12-03T19:54:24-03:00",
+    "releaseTag":  "v2.6.85-1796338464-55d2e04",
+    "exeSha256":  "3089a277837da099706c5ae57e79d5d5ec7d06b352b3d348105a91f56fce0bd9",
+    "setupSha256":  "b366d01cae3644f59e213e6d1248a73ff571a459b9f29c253e9b7e6c5e0a3891",
     "modulesSha256":  "2a671b7903ed11d7ec689c70186094e7787fe6e4d038679e2d6eb3eb5632832e",
-    "downloadUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.84-1796337730-b97c000/VortexPROSetup.exe",
-    "setupUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.84-1796337730-b97c000/VortexPROSetup.exe",
+    "downloadUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.85-1796338464-55d2e04/VortexPROSetup.exe",
+    "setupUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.85-1796338464-55d2e04/VortexPROSetup.exe",
     "modulesUrl":  "",
-    "releaseUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v2.6.84-1796337730-b97c000"
+    "releaseUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v2.6.85-1796338464-55d2e04"
 }
