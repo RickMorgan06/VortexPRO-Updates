@@ -1,21 +1,22 @@
 {
-    "version":  "2.6.89",
-    "commitSha":  "1f54135a990cba0e25c41ded5db7627eb141c489",
-    "shortSha":  "1f54135",
-    "commitEpoch":  1796341108,
-    "commitMessage":  "Correção definitiva do ReShade ao ativar DLSS Frame Gen / OptiScaler FG: OptiScaler gerencia ReShade64.dll via LoadReShade=true + DisableOverlays=false + PreserveSwapChain=true.\nReShade.ini agora usa NoReloadOnInit=0 e preserva presets/caminhos de shaders mesmo quando o Frame Gen recria o SwapChain.",
+    "version":  "2.6.90",
+    "commitSha":  "38d7750909bfefe36e6802d04e64c89e8cd92bc5",
+    "shortSha":  "38d7750",
+    "commitEpoch":  1796342378,
+    "commitMessage":  "Radar de Áudio (WASAPI): auto-reconexão automática em trocas/invalidações de dispositivo + acompanhamento do monitor ativo sempre no topo (ShowActivated=False + HWND_TOPMOST sem foco).\nReShade + DLSS Frame Gen corrigido: OptiScaler gerencia ReShade64.dll via LoadReShade=true + DisableOverlays=false + PreserveSwapChain=true e ReShade.ini usa NoReloadOnInit=0.\nToggle Gerador de Quadros (Frame Generation) disponível também na interface NVIDIA.",
     "changelog":  [
-                      "Correção definitiva do ReShade ao ativar DLSS Frame Gen / OptiScaler FG: OptiScaler gerencia ReShade64.dll via LoadReShade=true + DisableOverlays=false + PreserveSwapChain=true.",
-                      "ReShade.ini agora usa NoReloadOnInit=0 e preserva presets/caminhos de shaders mesmo quando o Frame Gen recria o SwapChain."
+                      "Radar de Áudio (WASAPI): auto-reconexão automática em trocas/invalidações de dispositivo + acompanhamento do monitor ativo sempre no topo (ShowActivated=False + HWND_TOPMOST sem foco).",
+                      "ReShade + DLSS Frame Gen corrigido: OptiScaler gerencia ReShade64.dll via LoadReShade=true + DisableOverlays=false + PreserveSwapChain=true e ReShade.ini usa NoReloadOnInit=0.",
+                      "Toggle Gerador de Quadros (Frame Generation) disponível também na interface NVIDIA."
                   ],
     "commitAuthor":  "RickMorgan",
-    "commitDate":  "2026-12-03T20:38:28-03:00",
-    "releaseTag":  "v2.6.89-1796341108-1f54135",
-    "exeSha256":  "161117bb1112a665d0394e750313768a514164212ca4c3aff2cd62260b2fee4a",
-    "setupSha256":  "1523f88f23085905d300176ccb624d764a2d308e02e219aefeb6ef6bf38c4244",
+    "commitDate":  "2026-12-03T20:59:38-03:00",
+    "releaseTag":  "v2.6.90-1796342378-38d7750",
+    "exeSha256":  "fbaa52edd2123221646ff71f5d8402dc4a688b93a62a23fd8ff5c85ae8423a35",
+    "setupSha256":  "8b29795d65f4b037d312d0250740f2931e1de8ef84ec7ba12226d37903f6e5f2",
     "modulesSha256":  "2a671b7903ed11d7ec689c70186094e7787fe6e4d038679e2d6eb3eb5632832e",
-    "downloadUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.89-1796341108-1f54135/VortexPROSetup.exe",
-    "setupUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.89-1796341108-1f54135/VortexPROSetup.exe",
+    "downloadUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.90-1796342378-38d7750/VortexPROSetup.exe",
+    "setupUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.90-1796342378-38d7750/VortexPROSetup.exe",
     "modulesUrl":  "",
-    "releaseUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v2.6.89-1796341108-1f54135"
+    "releaseUrl":  "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v2.6.90-1796342378-38d7750"
 }
