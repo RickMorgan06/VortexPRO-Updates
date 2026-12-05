@@ -1,20 +1,20 @@
 {
-  "version": "3.0.79",
-  "commitSha": "6c992da69831a0716f6efa94ddd0040ed21b916f",
-  "shortSha": "6c992da",
-  "commitEpoch": 1796494208,
-  "commitMessage": "=",
+  "version": "3.0.80",
+  "commitSha": "68a4ae7bca4febfb4cf6dc8fd5465c543041c1f0",
+  "shortSha": "68a4ae7",
+  "commitEpoch": 1796494385,
+  "commitMessage": "saindo da verçao beta para Verçao estavel para o publico",
   "changelog": [
-    "="
+    "saindo da verçao beta para Verçao estavel para o publico"
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-05T15:10:08-03:00",
-  "releaseTag": "v3.0.79-1796494208-6c992da",
-  "exeSha256": "1efadc05f35854a2a757c41eb9e28ebcec8c111caf01c135becdba687794141a",
-  "setupSha256": "032e3e72a9a333eeec0627df5ed158f953fdbb4b5b54babeb25a8088693d3420",
+  "commitDate": "2026-12-05T15:13:05-03:00",
+  "releaseTag": "v3.0.80-1796494385-68a4ae7",
+  "exeSha256": "72c9445a58a60ddf80cacfcf705657168d534d1bb7ad78878b985af1959f251c",
+  "setupSha256": "fa0343c1f1b577c1b56b8e101a868d726d2bfeb0cbfe4ffa62f779c27fb16fa4",
   "modulesSha256": "94ce97fe2b95b3775b0435673a1729eefeadb3d76b1e82fad50c7a6fb9e64939",
-  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.79-1796494208-6c992da/VortexPROSetup.exe",
-  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.79-1796494208-6c992da/VortexPROSetup.exe",
+  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.80-1796494385-68a4ae7/VortexPROSetup.exe",
+  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.80-1796494385-68a4ae7/VortexPROSetup.exe",
   "modulesUrl": "",
-  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.79-1796494208-6c992da"
+  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.80-1796494385-68a4ae7"
 }
