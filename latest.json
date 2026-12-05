@@ -1,20 +1,20 @@
 {
-  "version": "2.6.92",
-  "commitSha": "1483b6588a4d620a22a1e8e24491334aedb3ff95",
-  "shortSha": "1483b65",
-  "commitEpoch": 1796426313,
-  "commitMessage": "Atualizacao VORTEX PRO",
+  "version": "3.0.77",
+  "commitSha": "76c57c738ac09143f627ba3eb2bf44ede9f7d587",
+  "shortSha": "76c57c7",
+  "commitEpoch": 1796484960,
+  "commitMessage": "v3.0.76: Dashboard limpo, barra lateral uniforme e Efeito Vidro corrigido  - Removido o card \"Vortex Engine V3.0 / Super Boost 1-Clique\" do Dashboard - Barra lateral com cor uniforme: removidos os blocos escuros do topo (seletor de perfil) e do rodape - Efeito Vidro corrigido: cards mais escuros e legiveis, sem o aspecto leitoso/lavado - Corrigidos cards espremidos nas Configuracoes (Exportar/Importar Perfil e Jogos Customizados) - Corrigidos layouts responsivos que nao ocupavam a largura correta - Novos logos oficiais AMD, Intel e NVIDIA nos cards de hardware - Versao do Optimizer, Setup e Desinstalador atualizada para 3.0.76",
   "changelog": [
-    "Atualizacao VORTEX PRO"
+    "v3.0.76: Dashboard limpo, barra lateral uniforme e Efeito Vidro corrigido  - Removido o card \"Vortex Engine V3.0 / Super Boost 1-Clique\" do Dashboard - Barra lateral com cor uniforme: removidos os blocos escuros do topo (seletor de perfil) e do rodape - Efeito Vidro corrigido: cards mais escuros e legiveis, sem o aspecto leitoso/lavado - Corrigidos cards espremidos nas Configuracoes (Exportar/Importar Perfil e Jogos Customizados) - Corrigidos layouts responsivos que nao ocupavam a largura correta - Novos logos oficiais AMD, Intel e NVIDIA nos cards de hardware - Versao do Optimizer, Setup e Desinstalador atualizada para 3.0.76"
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-04T20:18:33-03:00",
-  "releaseTag": "v2.6.92-1796426313-1483b65",
-  "exeSha256": "01469396343173c74cf1466663af4380336e0d02f3e748c0d6adbade6449b2dc",
-  "setupSha256": "10f16fd030521b2176965412ff8c0a31088d2cf87c2adb32a452eb5a5d7e880e",
+  "commitDate": "2026-12-05T12:36:00-03:00",
+  "releaseTag": "v3.0.77-1796484960-76c57c7",
+  "exeSha256": "6b26776627191ed1073afbaa80b5b1b8ab01836d4a990e180a7ee0ead96f6755",
+  "setupSha256": "faae86b0738c6285ce912478a3a2686c1170318f489b0aea0d4d2e3174455d7c",
   "modulesSha256": "94ce97fe2b95b3775b0435673a1729eefeadb3d76b1e82fad50c7a6fb9e64939",
-  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.92-1796426313-1483b65/VortexPROSetup.exe",
-  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v2.6.92-1796426313-1483b65/VortexPROSetup.exe",
+  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.77-1796484960-76c57c7/VortexPROSetup.exe",
+  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.77-1796484960-76c57c7/VortexPROSetup.exe",
   "modulesUrl": "",
-  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v2.6.92-1796426313-1483b65"
+  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.77-1796484960-76c57c7"
 }
