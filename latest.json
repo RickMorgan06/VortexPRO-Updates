@@ -1,20 +1,20 @@
 {
-  "version": "3.0.80",
-  "commitSha": "68a4ae7bca4febfb4cf6dc8fd5465c543041c1f0",
-  "shortSha": "68a4ae7",
-  "commitEpoch": 1796494385,
-  "commitMessage": "saindo da verçao beta para Verçao estavel para o publico",
+  "version": "3.0.82",
+  "commitSha": "95e128fda024988f10f1d743631b0e03515db051",
+  "shortSha": "95e128f",
+  "commitEpoch": 1796541468,
+  "commitMessage": "v3.0.82: Perfil retrátil translúcido, foguete oculto no lugar do terminal, SSD estabilizado e Setup sem cortes  - Perfil do Usuário reconstruído com barra lateral retrátil translúcida abaixo do menu superior e cards Fluent Glass sem seção de telemetria duplicada - Execução 100% oculta em segundo plano (sem janelas de terminal ou códigos expostos) com animação de foguete/turbo e seleção em lote - Correção do uso de SSD em tempo real com janela estável contra picos falsos e exibição contínua de L/G MB/s - Ajustado layout inferior e largura dos botões no VortexPROSetup para evitar cortes - Suporte a chaves VIP Vitalícias (2 PCs) e correção de empilhamento nos cards de otimizações",
   "changelog": [
-    "saindo da verçao beta para Verçao estavel para o publico"
+    "v3.0.82: Perfil retrátil translúcido, foguete oculto no lugar do terminal, SSD estabilizado e Setup sem cortes  - Perfil do Usuário reconstruído com barra lateral retrátil translúcida abaixo do menu superior e cards Fluent Glass sem seção de telemetria duplicada - Execução 100% oculta em segundo plano (sem janelas de terminal ou códigos expostos) com animação de foguete/turbo e seleção em lote - Correção do uso de SSD em tempo real com janela estável contra picos falsos e exibição contínua de L/G MB/s - Ajustado layout inferior e largura dos botões no VortexPROSetup para evitar cortes - Suporte a chaves VIP Vitalícias (2 PCs) e correção de empilhamento nos cards de otimizações"
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-05T15:13:05-03:00",
-  "releaseTag": "v3.0.80-1796494385-68a4ae7",
-  "exeSha256": "72c9445a58a60ddf80cacfcf705657168d534d1bb7ad78878b985af1959f251c",
-  "setupSha256": "fa0343c1f1b577c1b56b8e101a868d726d2bfeb0cbfe4ffa62f779c27fb16fa4",
-  "modulesSha256": "94ce97fe2b95b3775b0435673a1729eefeadb3d76b1e82fad50c7a6fb9e64939",
-  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.80-1796494385-68a4ae7/VortexPROSetup.exe",
-  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.80-1796494385-68a4ae7/VortexPROSetup.exe",
+  "commitDate": "2026-12-06T04:17:48-03:00",
+  "releaseTag": "v3.0.82-1796541468-95e128f",
+  "exeSha256": "c5518fe8cbadf6046ffa8a38fa5d1b2fe36ca9432cad80bec3e49ccf2d10bd1e",
+  "setupSha256": "b268c53dc3cdf0735badf7e3de3783db62958367666fc9a0b321373cf9386d27",
+  "modulesSha256": "e8a8e76389fc34f6ad67879536dacb0bffaa5ac9cac365f18a1aac8d14e30ee7",
+  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.82-1796541468-95e128f/VortexPROSetup.exe",
+  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.82-1796541468-95e128f/VortexPROSetup.exe",
   "modulesUrl": "",
-  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.80-1796494385-68a4ae7"
+  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.82-1796541468-95e128f"
 }
