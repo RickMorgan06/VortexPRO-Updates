@@ -1,126 +1,161 @@
 <div align="center">
 
-<img src="./assets/logo.png" alt="VÓRTEX PRO OPTIMIZER Logo" width="170" />
+<a href="https://github.com/RickMorgan06/VortexPRO-Updates/releases/latest">
+  <img src="./assets/banner-hero.png" alt="VÓRTEX PRO OPTIMIZER — Portal Oficial do Projeto" width="100%" />
+</a>
 
-# VÓRTEX PRO
+<br />
+<br />
 
-**Gaming & System Performance Engine para Windows 10 / 11 (x64)**  
-Por **RickMorgan**
+<img src="./assets/avatar-github.png" alt="Foto Oficial VÓRTEX PRO OPTIMIZER" width="128" />
 
-[![Baixar Instalador](https://img.shields.io/badge/Download-VortexPROSetup.exe-E50914?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/RickMorgan06/VortexPRO-Updates/releases/latest/download/VortexPROSetup.exe)
-[![Última Versão](https://img.shields.io/github/v/release/RickMorgan06/VortexPRO-Updates?style=for-the-badge&label=Vers%C3%A3o&color=111827)](https://github.com/RickMorgan06/VortexPRO-Updates/releases/latest)
-[![Plataforma](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D6?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/RickMorgan06/VortexPRO-Updates/releases/latest)
-[![Estrelas](https://img.shields.io/github/stars/RickMorgan06/VortexPRO-Updates?style=for-the-badge&label=Estrelas&color=F59E0B)](https://github.com/RickMorgan06/VortexPRO-Updates/stargazers)
+# VÓRTEX PRO OPTIMIZER
 
-<sub>Curtiu o projeto? Clique em **⭐ Star** no topo da página para acompanhar todas as novidades!</sub>
+**Gaming, Áudio Tático & System Performance Engine para Windows 10 / 11 (x64)**  
+Desenvolvido por **RickMorgan** • **Software Proprietário (Closed-Source)**
 
-[Baixar VortexPROSetup.exe](https://github.com/RickMorgan06/VortexPRO-Updates/releases/latest/download/VortexPROSetup.exe) • [Todas as Releases](https://github.com/RickMorgan06/VortexPRO-Updates/releases) • [Guia de Instalação](#-instalação-e-atualização-automática)
+<p>
+  <a href="https://github.com/RickMorgan06/VortexPRO-Updates/releases/latest/download/VortexPROSetup.exe">
+    <img src="https://img.shields.io/badge/Download-VortexPROSetup.exe-E50914?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar VortexPROSetup.exe" />
+  </a>
+  <a href="https://github.com/RickMorgan06/VortexPRO-Updates/releases/latest">
+    <img src="https://img.shields.io/github/v/release/RickMorgan06/VortexPRO-Updates?style=for-the-badge&label=Vers%C3%A3o&color=111827&logo=github" alt="Última Versão" />
+  </a>
+  <a href="https://github.com/RickMorgan06/VortexPRO-Updates">
+    <img src="https://img.shields.io/badge/C%C3%B3digo-Closed--Source%20(Privado)-7C3AED?style=for-the-badge&logo=shield&logoColor=white" alt="Closed-Source" />
+  </a>
+  <a href="https://github.com/RickMorgan06/VortexPRO-Updates">
+    <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D6?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows 10 e 11 x64" />
+  </a>
+  <a href="https://github.com/RickMorgan06/VortexPRO-Updates/stargazers">
+    <img src="https://img.shields.io/github/stars/RickMorgan06/VortexPRO-Updates?style=for-the-badge&label=Stars&color=F59E0B&logo=github" alt="Estrelas no GitHub" />
+  </a>
+</p>
+
+<p>
+  <a href="#-como-baixar-e-instalar"><strong>📥 Baixar Instalador Oficial</strong></a> •
+  <a href="#-suíte-completa-de-recursos"><strong>⚡ Ver Recursos</strong></a> •
+  <a href="#-código-fechado-segurança-e-integridade"><strong>🔒 Segurança &amp; Closed-Source</strong></a> •
+  <a href="https://github.com/RickMorgan06/VortexPRO-Updates/releases"><strong>📦 Todas as Releases</strong></a>
+</p>
 
 </div>
 
 ---
 
-## ⚡ Visão Geral
-
-O **VÓRTEX PRO** é uma plataforma completa em **C# / WPF nativo** para otimização extrema do Windows, gerenciamento de jogos em modo console, áudio tático competitivo em tempo real com **Equalizer APO ao vivo**, upscaling multi-GPU (**AMD FSR 4** e **NVIDIA DLSS 5**), telemetria avançada e preparação limpa do sistema.
-
-Principais diferenciais:
-- **Zero Injeção Invasiva em Jogos Online**: Overlay OSD, Game Booster, Mira Central, Replay MP4 e Audio Intelligence funcionam externamente ou via captura passiva WASAPI.
-- **Persistência Total em Segundo Plano**: todas as configurações ativas (Audio Intelligence, Equalizer APO ao vivo, Modo Passos, Radar, Overlay, Mira, Replay Buffer, Game Booster e atalhos `Home` / `F6`) continuam rodando em tempo real quando o aplicativo é minimizado para a bandeja, parando somente ao encerrar por completo.
-- **Interface Personalizável**: múltiplos temas e skins visuais, **Busca Global (`Ctrl + K`)** e **Central de Notificações (Sino)** silenciosa no topo da janela.
+> [!IMPORTANT]
+> **⭐ Gostou do VÓRTEX PRO? Deixe sua Estrela (`Star`) lá no topo direito desta página!**  
+> Esta é a **página oficial do projeto VÓRTEX PRO OPTIMIZER** no GitHub. A única diferença em relação a projetos open-source é que o **código-fonte é mantido privado** — aqui ficam a apresentação oficial do software, o download verificado do instalador e todas as versões publicadas. Cada ⭐ **Star** apoia o projeto!
 
 ---
 
-## 🚀 Tudo o que o VÓRTEX PRO faz
+## 🛡️ Sobre o Projeto & Modelo Closed-Source
 
-### 1. Catálogo de Otimizações, Tweaks & Planos de Energia
-- **+320 Tweaks Criptografados (`tweaks.vpx`)**: ajustes testados e organizados por categoria — **Windows & Sistema**, **CPU & Agendador**, **GPU & Gráficos** (HAGS, prioridades de renderização), **Memória RAM** (limpeza automática de Standby RAM / Working Set), **Disco/SSD** (TRIM e serviços pesados), **Input Lag** (mouse/teclado/USB) e **Debloater Windows**.
-- **Planos Prontos em 1 Clique**: **PC Fraco**, **PC Leve**, **PC Mediano**, **PC Forte**, **E-sports** e **Trabalho**, além de **33 Planos de Energia** otimizados.
-- **MSI Mode PCIe**: ativação de *Message Signaled Interrupts* diretamente para GPU, placas de rede e controladoras USB.
+O **VÓRTEX PRO OPTIMIZER** é distribuído sob licença proprietária (**Closed-Source**).  
+O código-fonte permanece privado em repositório interno para proteger:
+- Propriedade intelectual das engines de áudio, upscaling e otimização de sistema;
+- Integridade do sistema de licenciamento (`ECDSA P-256`, vínculo por hardware e proteção DPAPI);
+- Defesa contra modificações maliciosas e clones adulterados distribuídos por terceiros.
 
-### 2. Diagnóstico de Saúde do PC & Monitoramento em Tempo Real
-- **Painel Hardware Ao Vivo**: leitura contínua de CPU, GPU, RAM, temperatura, clocks e alertas automáticos de compatibilidade (ex.: plano de energia incompatível com a CPU ou notebook).
-- **Verificações Reais do Sistema**: taxa de atualização real em **Hz** do monitor, status de **VBS/HVCI**, **XMP/EXPO** na memória RAM e saúde **SMART dos SSDs**.
-- **Busca Global Unificada (`Ctrl + K`)**: encontre instantaneamente qualquer tweak, utilitário, plano de energia ou jogo instalado.
-
-### 3. Rede Avançada, Benchmark de DNS & Ping BR
-- **DNS Benchmark Automático**: mede latência real (Cloudflare, Google, Quad9, OpenDNS e mais) e aplica o DNS mais rápido com um clique.
-- **Monitor de Ping BR**: testes em tempo real para servidores brasileiros (**Warzone**, **CS2**, **Valorant**, **LoL**, **Fortnite**).
-- **Limpeza Automática na Bandeja**: flush de DNS e alívio de RAM sob pressão configuráveis.
-
-### 4. Big Picture (Launcher em Tela Cheia Sem Borda Estilo Console)
-- **Tela Cheia Exclusiva / Sem Borda**: cobre 100% do monitor (inclusive a barra de tarefas, sem bordas DWM) ao abrir pelo topo do aplicativo, com saída rápida pelo botão discreto superior ou tecla `Esc`.
-- **Detecção Inteligente Multi-Loja**: varredura automática em **Steam**, **Epic Games**, **Riot Games**, **EA App**, pastas locais e `.exe` adicionados manualmente — filtrando utilitários/anti-cheats falsos e deduplicando títulos.
-- **Capas, Banners & Trailers Automáticos**: download em segundo plano de artes e vídeos preview em velocidade 1x (com controle de som no player, pausa automática ao iniciar jogo e troca rápida de capa/vídeo).
-- **4 Temas Console**: **PS5 Horizon**, **Steam Big Picture**, **Xbox Series** e **Vórtex Neon**.
-- **Controle Nativo (XInput / DualSense)** + menu lateral retrátil (**Ações do Jogo**) com ícones vetoriais, atalho direto para **Upscale**, ocultar/remover jogo e acesso aos **Otimizadores Rápidos**.
-
-### 5. Vórtex Upscale (AMD FSR 4 + NVIDIA DLSS 5)
-Módulo dedicado para jogos **Offline / Single-Player** com suporte às APIs **DX11**, **DX12**, **Vulkan**, **DX9**, **DX8** e **OpenGL**:
-- **Seleção por Marca de GPU**:
-  - **AMD Radeon → FSR 4**: baseado em **OptiScaler_DLSSNR v0.2.0** (`ffx` / `UpscalerIndex=0` FSR 4.0.2, `Fsr4ForceModel=2` INT8 para RDNA 2/3, `FsrAgilitySDKUpgrade` e **FSR Frame Generation**).
-  - **NVIDIA GeForce RTX → DLSS 5**: integração com **OptiScaler_DLSSNR v0.2.0 (`[DlssNr]`)** + **RenoDX DLSS 5** + runtimes `nvngx_dlss.dll`, `nvngx_dlssg.dll`, `nvngx_dlssnr.dll`, `sl.dlss_nr.dll` + **Feeder Universal**.
-- **Download Flexível (~279 MB)**: você pode optar por instalar os módulos do DLSS 5 / Upscale diretamente no `VortexPROSetup.exe` ou baixar sob demanda dentro do próprio app quando clicar na aba Upscale.
-- **Verificação Obrigatória de Placa de Vídeo**: valida automaticamente sua GPU antes de ativar (impedindo ativação incompatível e orientando o modo correto para sua placa).
-- **Trava Obrigatória Anti-Cheat**: detecta **EasyAntiCheat**, **BattlEye**, **Riot Vanguard**, **EA AntiCheat / Javelin**, **Ricochet**, **FACEIT** e **VAC**, bloqueando alterações em jogos online competitivos.
-- **Grade em Blocos + Card Expansível + Backup em 1 Clique**: backup transacional antes de modificar arquivos e restauração exata para o original com 1 clique.
-- **Menu In-Game Personalizado do Vórtex + Atalhos**:
-  - `Home` — Painel flutuante personalizado **Vórtex Upscale** (*Feather Control, Módulo Universal, NR Styler, Modo ON/OFF, Global Control, nitidez e resolução*)
-  - `Insert` — Menu completo do **OptiScaler**
-  - `F6` / `End` — Liga / desliga o Upscale em tempo real
-  - `F5` — Comparativo visual **A/B Split**
-
-### 6. Vórtex Audio Intelligence & Modo Passos Pro (WASAPI + Equalizer APO Ao Vivo)
-Processamento passivo em tempo real sobre a saída de áudio do Windows **com equalização real aplicada ao vivo no headset**:
-- **Equalizador 8 Bandas Ao Vivo no Headset (Equalizer APO)**: aplica sua curva paramétrica e presets diretamente no headset selecionado via `vortex_pro_eq.txt` (sem alterar arquivos do sistema), com detecção de status em tempo real, instalação em 1 clique e acesso rápido ao `Configurator.exe`.
-- **Perfis Recomendados por Headset × Jogo (1 Clique)**: calibrações otimizadas para **Fifine**, **HyperX**, **Logitech G**, **Razer**, **IEM In-Ear** e **JBL/Padrão** com foco em **Call of Duty: Warzone**, **Counter-Strike 2 (CS2)** e **Valorant**.
-- **Modo Passos Pro (Compressor DRC + Limiter)**: atenua picos altos de explosões e tiros enquanto preserva a nitidez máxima de passos, recargas e portas.
-- **Radar Sonoro 360° & Radar Visual OSD**: leitura espacial em estéreo e surround **5.1 / 7.1** com indicador direcional sobre a tela.
-- **Espectrograma / FFT, Classificação Acústica & Calibração**: analisador de fase/clipping, microfone, Dynamic Audio Zoom com snippet em memória e calibração de canais **L/R**.
-
-### 7. Game Booster Ao Vivo, Overlay OSD, Mira Central, Replay & Benchmark
-- **Game Booster Inteligente**: detecta o jogo em primeiro plano, aplica afinidade **P-Core / E-Core**, prioridade de CPU/GPU e limpa RAM automaticamente ao abrir o jogo.
-- **Overlay OSD Pro (Sem Injeção)**: monitoramento discreto (`Ctrl + Shift + O`) em **5 estilos visuais** com **FPS**, **1% Low**, frametime e temperaturas.
-- **Benchmark Center**: registra sessões reais com **FPS Médio** e **1% Low**, histórico das últimas 10 partidas e comparativo **Antes vs Depois**.
-- **Clipe & Replay Instantâneo**: buffer contínuo em memória RAM com salvamento rápido em **MP4**.
-- **Mira Central Estática & Treino FPS / Diário K/D**: retículo customizável, cronômetro (`Ctrl + Shift + T` / `Ctrl + Shift + R`) e registro de partidas (`Ctrl + Shift + K`).
-
-### 8. Formatação Limpa Windows 10/11 & Pendrive Bootável
-- **Criador de Pendrive Bootável & Modo Gamer Limpo (`autounattend.xml`)**: prepara a mídia com criação automática de conta local, remoção de bloatware na instalação e bypass de requisitos **TPM / RAM**.
-- **Pacote Pós-Formatação (`VortexPostInstall`)**: reinstalação automatizada do ambiente pós-formatação.
-
-### 9. Utilitários Pro, Notificações, Cloud Sync & `.vortexprofile`
-- **Suíte de Utilitários**: Atualizador de Aplicativos, Drivers, Desinstalador Pro, Analisador de Disco & Duplicados, Gerenciador de Processos/Serviços, Diagnóstico BSOD, Destruidor Seguro e Reparo do Windows.
-- **Central de Notificações (Sino)**: ícone discreto no topo (amarelo quando há alertas não lidos, cinza quando vazio) com painel lateral dedicado.
-- **Conta Vórtex & Cloud Sync**: autenticação segura (OAuth / E-mail / 2FA com proteção **DPAPI**) com sincronização automática de **Audio Intelligence**, **Upscale**, perfis de jogos e preferências.
-- **Backup Portátil (`.vortexprofile`)**: exporte e importe toda a sua configuração em um único arquivo após formatar ou trocar de PC.
+Nesta **página principal pública (`RickMorgan06/VortexPRO-Updates`)** você encontra:
+- Visão completa dos recursos e tecnologias da plataforma;
+- Instalador oficial compilado e verificado via pipeline automatizado (**`VortexPROSetup.exe`**);
+- Histórico transparente de novidades e verificação por hash **SHA-256** ([`latest.json`](./latest.json)) em cada versão lançada.
 
 ---
 
-## 📦 Instalação e Atualização Automática
+## ✨ Visão Geral da Plataforma
 
-1. Baixe o instalador oficial na página de releases:
-   - 👉 [**Baixar VortexPROSetup.exe (Última Versão)**](https://github.com/RickMorgan06/VortexPRO-Updates/releases/latest/download/VortexPROSetup.exe)
-2. Execute o `VortexPROSetup.exe` (ele já contém o aplicativo principal e o desinstalador oficial embutidos na pasta de instalação, além de opções para pacote pós-formatação e módulos extras do **Upscale**).
-3. Sempre que houver uma nova compilação publicada, o **VÓRTEX PRO** verifica automaticamente em segundo plano e notifica no **Sino** / menu de atualização para baixar e atualizar direto pelo `VortexPROSetup.exe`.
+Construído nativamente em **C# / .NET 8 (WPF)** com interface moderna em vidro acrílico e execução oculta de alto desempenho, o **VÓRTEX PRO** reúne em um único aplicativo tudo o que um PC gamer ou estação de trabalho precisa — sem injetar código invasivo em jogos protegidos por anti-cheat.
 
-| Arquivo na Release | Descrição |
+| Pilar | O que entrega na prática |
 | :--- | :--- |
-| **`VortexPROSetup.exe`** | Instalador oficial completo (instala e atualiza o VÓRTEX PRO automaticamente) |
+| **⚡ Otimização Segura & Reversível** | **+300 tweaks criptografados (`tweaks.vpx`)**, planos prontos em 1 clique, **33 planos de energia**, **Standby List Cleaner no kernel**, histórico com **reversão em lote** e código portátil (`VTX-CFG-...`). |
+| **🎧 Áudio Tático Competitivo** | Equalização paramétrica ao vivo via **Equalizer APO**, **Modo Passos Pro**, **Radar Sonoro 360°** e calibragem por modelo de headset e FPS. |
+| **🚀 Upscale Multi-GPU** | Gerenciador dedicado para **AMD FSR 4** e **NVIDIA DLSS 5** com detecção de jogos compatíveis, backup automático e bloqueio preventivo em títulos com anti-cheat online. |
+| **🎮 Experiência Console & OSD** | **Modo Big Picture** em tela cheia sem bordas, **Game Booster inteligente** (afinidade P-Core/E-Core), **Overlay OSD Pro** em 5 estilos, **Replay MP4 em RAM** e **Benchmark Antes vs Depois**. |
+| **🛡️ Saúde & Verificação Real** | Telemetria de CPU/GPU/RAM/SSD ao vivo, verificação de **Hz reais do monitor**, **VBS/HVCI**, **XMP/EXPO**, **SMART dos SSDs** e exportação de relatório técnico `.txt`. |
 
 ---
 
-## 🔒 Segurança e Integridade
+## ⚡ Suíte Completa de Recursos
 
-- **Backup & Reversão**: otimizações do Windows e arquivos modificados pelo Upscale contam com backup automático e restauração em 1 clique.
-- **Transparência Anti-Cheat**: o Upscale bloqueia jogos protegidos por anti-cheat online; Overlay, Radar e Audio Intelligence atuam de forma passiva.
-- **Verificação SHA-256**: toda atualização baixada pelo instalador ou pelo aplicativo valida integridade e assinatura antes de aplicar.
+### 1. Catálogo de Otimizações, Planos de Energia & Reversão Inteligente
+- **+300 Tweaks Dedicados por Categoria**: **Windows & Sistema**, **CPU & Agendador** (Boost Mode, Coalescing Timer e prioridades), **GPU & Gráficos** (HAGS, prioridades de renderização, Link State PCIe e caches de shader), **RAM** (Standby List Cleaner automático no kernel por gatilho real, Working Set e split threshold), **Disco/SSD** (TRIM e serviços pesados), **Input Lag** (mouse/teclado/USB) e **Debloater Windows**.
+- **Perfis de 1 Clique**: **PC Fraco**, **PC Leve**, **PC Mediano**, **PC Forte**, **E-sports** e **Trabalho**, além de **33 Planos de Energia** otimizados.
+- **MSI Mode PCIe & Afinidade IRQ**: ativação de *Message Signaled Interrupts* e distribuição limpa de interrupções (evitando sobrecarga no Núcleo 0 para GPU, rede e controladoras USB).
+- **Histórico em Lote & Compartilhamento (`VTX-CFG`)**: acompanhe cada alteração aplicada, reverta um lote inteiro com um clique, exporte diagnósticos completos e compartilhe seu setup via código portátil.
+
+### 2. Áudio Tático Competitivo (`Audio Intelligence`)
+- **Equalizer APO em Tempo Real**: ajustes instantâneos de graves, agudos, clareza vocal e presença sem reiniciar o computador.
+- **Modo Passos Pro (DRC + Limiter)**: reduz picos bruscos de explosões e disparos para destacar passos, recargas e movimentação inimiga em shooters como **Call of Duty: Warzone**, **CS2** e **Valorant**.
+- **Perfis Calibrados por Headset**: presets dedicados para **HyperX Cloud**, **Astro**, **Logitech G**, **Razer**, **IEM In-Ear** e headsets padrão.
+- **Radar Sonoro 360° & Espectrograma FFT**: leitura espacial estéreo / 5.1 / 7.1, indicador direcional OSD passivo, checagem de fase/clipping e calibragem **L / R**.
+
+### 3. Launcher Big Picture (Tela Cheia Sem Bordas Estilo Console)
+- **Imersão Total**: ocupa 100% da tela (incluindo barra de tarefas, sem bordas DWM) e sai rapidamente com `Esc` ou pelo botão discreto superior.
+- **Biblioteca Multi-Loja Automática**: detecta jogos da **Steam**, **Epic Games**, **Riot Games**, **EA App**, diretórios locais e `.exe` adicionados manualmente — removendo anti-cheats e executáveis duplicados.
+- **Capas, Banners & Trailers Automáticos**: download assíncrono em segundo plano para deixar a biblioteca pronta para controle ou teclado.
+
+### 4. Game Booster Ao Vivo, Overlay OSD, Mira Central, Replay & Benchmark
+- **Game Booster Automático**: identifica o jogo em primeiro plano, prioriza CPU/GPU, organiza núcleos híbridos e alivia Standby RAM sob demanda.
+- **Overlay OSD Pro (Sem Injeção)**: monitoramento discreto (`Ctrl + Shift + O`) em **5 layouts visuais** com **FPS**, **1% Low**, frametime, clocks e temperaturas.
+- **Benchmark Center & Micro-Benchmark de Sistema**: compare sessões reais (**FPS Médio** e **1% Low** antes vs depois) e execute testes rápidos de memória, leitura/latência e resposta do sistema direto no painel.
+- **Replay Instantâneo MP4 & Treino FPS**: buffer contínuo em RAM para salvar melhores jogadas em `.mp4`, retículo customizável e placar/cronômetro (`Home` / `F6` / `Ctrl + Shift + T/R/K`).
+
+### 5. Rede BR, Diagnóstico de Hardware & Suíte de Manutenção
+- **DNS Benchmark & Ping BR**: testa latência real de **Cloudflare**, **Google**, **Quad9**, **OpenDNS** e monitora ping para servidores brasileiros (**Warzone**, **CS2**, **Valorant**, **LoL**, **Fortnite**).
+- **Utilitários Integrados & Resgate do Windows**: Resgate em 1 clique (Alt+Tab, Captura `Win+Shift+S` e serviços críticos), Detector Ao Vivo de Overlays/Injeções no `explorer.exe`, Teste de Bufferbloat, Limpeza Inteligente de Caches/Shaders, Atualizador de Apps & Drivers, Desinstalador Pro e Reparo do Windows.
+- **Formatação Gamer Limpa (`Windows 10/11`) & Backup `.vpxprofile`**: criador de pendrive bootável com `autounattend.xml` otimizado, pacote **Pós-Formatação** e backup portátil completo em arquivo único.
+- **Conta Vórtex, Cloud Sync & `.vortexprofile`**: sincronização protegida por **DPAPI** e exportação/importação completa de perfil em arquivo único.
+
+---
+
+## 📦 Como Baixar e Instalar
+
+1. Clique no link direto da última build oficial:
+   - 👉 [**Baixar VortexPROSetup.exe (Última Versão Oficial)**](https://github.com/RickMorgan06/VortexPRO-Updates/releases/latest/download/VortexPROSetup.exe)
+2. Execute o **`VortexPROSetup.exe`** no Windows 10 ou Windows 11 (64 bits).
+3. Escolha suas opções de instalação (atalhos, pacote pós-formatação e módulo opcional **Upscale FSR 4 / DLSS 5**).
+4. O aplicativo conta com **atualizador automático embutido** conectado diretamente a esta página para manter sua versão sempre em dia.
+
+| Artefato na Release | Finalidade |
+| :--- | :--- |
+| **`VortexPROSetup.exe`** | Instalador oficial completo (instala o `VORTEX_PRO_OPTIMIZER.exe`, `VORTEX_PRO_UNINSTALL.exe` e atualiza instalações existentes) |
+| **`latest.json`** | Manifesto oficial com versão, changelog e hash **SHA-256** verificado antes da atualização |
+
+---
+
+## 🔒 Código Fechado, Segurança e Integridade
+
+- **Somente Downloads Oficiais**: nunca execute versões recompiladas ou espelhos de terceiros fora de `github.com/RickMorgan06/VortexPRO-Updates`.
+- **Verificação Criptográfica SHA-256**: tanto o instalador quanto o atualizador interno conferem a integridade do binário usando os hashes publicados em [`latest.json`](./latest.json) antes de iniciar qualquer instalação.
+- **Assinatura Digital de Licenças & Vaults**: vaults de interface e catálogo são armazenados em containers criptografados e validados em tempo de execução contra adulteração.
+- **Ponto de Restauração & Backup em 1 Clique**: cada alteração profunda possui backup ou reversão nativa integrada (além de criação rápida de Ponto de Restauração do Windows).
+
+<details>
+<summary><strong>❓ Perguntas Frequentes (Antivírus, Anti-Cheat e Código Fechado)</strong></summary>
+
+1. **Por que o código-fonte não está aberto aqui?**  
+   O projeto usa mecanismos próprios de proteção de catálogo, integridade binária e licenciamento. Manter o código-fonte fechado impede adulterações maliciosas e clonagem indevida, enquanto esta página garante total transparência nas releases e changelogs públicos.
+
+2. **Posso tomar ban em jogos competitivos usando o VÓRTEX PRO?**  
+   Não pelos recursos de otimização, áudio, Big Picture ou OSD: todos operam externamente ou via áudio passivo do Windows, sem injetar DLLs em jogos online. Além disso, o módulo de **Upscale** possui bloqueio preventivo contra injeção em jogos com anti-cheat ativo.
+
+3. **Como posso apoiar o projeto se o código é fechado?**  
+   Clique em **⭐ Star** no canto superior direito desta página, compartilhe o link oficial **`github.com/RickMorgan06/VortexPRO-Updates`** com amigos e teste as novidades de cada versão!
+
+</details>
 
 ---
 
 <div align="center">
 
-**VÓRTEX PRO** • Por **RickMorgan**  
-[Ir para Releases e Download](https://github.com/RickMorgan06/VortexPRO-Updates/releases/latest)
+<img src="./assets/logo.png" alt="Logo VÓRTEX PRO" width="76" />
+
+### Curtiu o projeto? Clique em ⭐ **Star** lá no topo!
+
+**VÓRTEX PRO OPTIMIZER** • Desenvolvido por **RickMorgan** • **All Rights Reserved (Closed-Source)**  
+[📥 Baixar Última Versão](https://github.com/RickMorgan06/VortexPRO-Updates/releases/latest/download/VortexPROSetup.exe) • [📋 Notas de Lançamento](https://github.com/RickMorgan06/VortexPRO-Updates/releases)
 
 </div>
