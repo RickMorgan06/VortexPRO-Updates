@@ -1,20 +1,25 @@
 {
-  "version": "3.0.82",
-  "commitSha": "95e128fda024988f10f1d743631b0e03515db051",
-  "shortSha": "95e128f",
-  "commitEpoch": 1796541468,
-  "commitMessage": "v3.0.82: Perfil retrátil translúcido, foguete oculto no lugar do terminal, SSD estabilizado e Setup sem cortes  - Perfil do Usuário reconstruído com barra lateral retrátil translúcida abaixo do menu superior e cards Fluent Glass sem seção de telemetria duplicada - Execução 100% oculta em segundo plano (sem janelas de terminal ou códigos expostos) com animação de foguete/turbo e seleção em lote - Correção do uso de SSD em tempo real com janela estável contra picos falsos e exibição contínua de L/G MB/s - Ajustado layout inferior e largura dos botões no VortexPROSetup para evitar cortes - Suporte a chaves VIP Vitalícias (2 PCs) e correção de empilhamento nos cards de otimizações",
+  "version": "3.0.83",
+  "commitSha": "afb1406737861f2eeeed462600557c027d3ebf94",
+  "shortSha": "afb1406",
+  "commitEpoch": 1796593262,
+  "commitMessage": "Motor Quântico em Lote & Console Ao Vivo: aplique múltiplos ajustes de uma só vez com execução oculta e acompanhamento em tempo real.\nStandby List Cleaner Inteligente & Timer 0.50 ms: alívio automático de memória no kernel e resposta máxima apenas durante jogos.\nResgate do Windows & Detector de Conflitos: restaure Alt+Tab, Captura de Tela e identifique overlays/módulos externos em 1 clique.\nNovos Ajustes de CPU, GPU, Rede & Bufferbloat: Boost Mode, Coalescing Timer, MSI/IRQ Sem Core 0 e diagnóstico completo de latência.\nMicro-Benchmark & Backup .vpxprofile: compare resultados Antes vs Depois, compartilhe setups (VTX-CFG) e proteja sua configuração.\nSegurança ECDSA P-256 & Verificação Digital: vínculo HWID reforçado, gestão segura de licenças e integridade SHA-256.",
   "changelog": [
-    "v3.0.82: Perfil retrátil translúcido, foguete oculto no lugar do terminal, SSD estabilizado e Setup sem cortes  - Perfil do Usuário reconstruído com barra lateral retrátil translúcida abaixo do menu superior e cards Fluent Glass sem seção de telemetria duplicada - Execução 100% oculta em segundo plano (sem janelas de terminal ou códigos expostos) com animação de foguete/turbo e seleção em lote - Correção do uso de SSD em tempo real com janela estável contra picos falsos e exibição contínua de L/G MB/s - Ajustado layout inferior e largura dos botões no VortexPROSetup para evitar cortes - Suporte a chaves VIP Vitalícias (2 PCs) e correção de empilhamento nos cards de otimizações"
+    "Motor Quântico em Lote & Console Ao Vivo: aplique múltiplos ajustes de uma só vez com execução oculta e acompanhamento em tempo real.",
+    "Standby List Cleaner Inteligente & Timer 0.50 ms: alívio automático de memória no kernel e resposta máxima apenas durante jogos.",
+    "Resgate do Windows & Detector de Conflitos: restaure Alt+Tab, Captura de Tela e identifique overlays/módulos externos em 1 clique.",
+    "Novos Ajustes de CPU, GPU, Rede & Bufferbloat: Boost Mode, Coalescing Timer, MSI/IRQ Sem Core 0 e diagnóstico completo de latência.",
+    "Micro-Benchmark & Backup .vpxprofile: compare resultados Antes vs Depois, compartilhe setups (VTX-CFG) e proteja sua configuração.",
+    "Segurança ECDSA P-256 & Verificação Digital: vínculo HWID reforçado, gestão segura de licenças e integridade SHA-256."
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-06T04:17:48-03:00",
-  "releaseTag": "v3.0.82-1796541468-95e128f",
-  "exeSha256": "c5518fe8cbadf6046ffa8a38fa5d1b2fe36ca9432cad80bec3e49ccf2d10bd1e",
-  "setupSha256": "b268c53dc3cdf0735badf7e3de3783db62958367666fc9a0b321373cf9386d27",
+  "commitDate": "2026-12-06T18:41:02-03:00",
+  "releaseTag": "v3.0.83-1796593262-afb1406",
+  "exeSha256": "54d85aae43b65d1d520c7b80ca7b08c2201a3e63ea37da41e3064d865662bb0f",
+  "setupSha256": "fb41390a49c154d4e16e0f7e0ab42cea1be70e11e04c554159f44fe8ed939221",
   "modulesSha256": "e8a8e76389fc34f6ad67879536dacb0bffaa5ac9cac365f18a1aac8d14e30ee7",
-  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.82-1796541468-95e128f/VortexPROSetup.exe",
-  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.82-1796541468-95e128f/VortexPROSetup.exe",
+  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.83-1796593262-afb1406/VortexPROSetup.exe",
+  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.83-1796593262-afb1406/VortexPROSetup.exe",
   "modulesUrl": "",
-  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.82-1796541468-95e128f"
+  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.83-1796593262-afb1406"
 }
