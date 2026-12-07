@@ -1,10 +1,11 @@
 {
-  "version": "3.0.83",
-  "commitSha": "afb1406737861f2eeeed462600557c027d3ebf94",
-  "shortSha": "afb1406",
-  "commitEpoch": 1796593262,
-  "commitMessage": "Motor Quântico em Lote & Console Ao Vivo: aplique múltiplos ajustes de uma só vez com execução oculta e acompanhamento em tempo real.\nStandby List Cleaner Inteligente & Timer 0.50 ms: alívio automático de memória no kernel e resposta máxima apenas durante jogos.\nResgate do Windows & Detector de Conflitos: restaure Alt+Tab, Captura de Tela e identifique overlays/módulos externos em 1 clique.\nNovos Ajustes de CPU, GPU, Rede & Bufferbloat: Boost Mode, Coalescing Timer, MSI/IRQ Sem Core 0 e diagnóstico completo de latência.\nMicro-Benchmark & Backup .vpxprofile: compare resultados Antes vs Depois, compartilhe setups (VTX-CFG) e proteja sua configuração.\nSegurança ECDSA P-256 & Verificação Digital: vínculo HWID reforçado, gestão segura de licenças e integridade SHA-256.",
+  "version": "3.0.84",
+  "commitSha": "dee2d9099f63b49c674c1b1c3737040612c7da0f",
+  "shortSha": "dee2d90",
+  "commitEpoch": 1796608204,
+  "commitMessage": "Proteção Blindada NVIDIA e AMD: drivers, overlays e softwares de vídeo na bandeja nunca são encerrados por otimizadores ou limpeza de RAM.\nMotor Quântico em Lote & Console Ao Vivo: aplique múltiplos ajustes de uma só vez com execução oculta e acompanhamento em tempo real.\nStandby List Cleaner Inteligente & Timer 0.50 ms: alívio automático de memória no kernel e resposta máxima apenas durante jogos.\nResgate do Windows & Detector de Conflitos: restaure Alt+Tab, Captura de Tela e identifique overlays/módulos externos em 1 clique.\nNovos Ajustes de CPU, GPU, Rede & Bufferbloat: Boost Mode, Coalescing Timer, MSI/IRQ Sem Core 0 e diagnóstico completo de latência.\nMicro-Benchmark & Backup .vpxprofile: compare resultados Antes vs Depois, compartilhe setups (VTX-CFG) e proteja sua configuração.\nSegurança ECDSA P-256 & Verificação Digital: vínculo HWID reforçado, gestão segura de licenças e integridade SHA-256.",
   "changelog": [
+    "Proteção Blindada NVIDIA e AMD: drivers, overlays e softwares de vídeo na bandeja nunca são encerrados por otimizadores ou limpeza de RAM.",
     "Motor Quântico em Lote & Console Ao Vivo: aplique múltiplos ajustes de uma só vez com execução oculta e acompanhamento em tempo real.",
     "Standby List Cleaner Inteligente & Timer 0.50 ms: alívio automático de memória no kernel e resposta máxima apenas durante jogos.",
     "Resgate do Windows & Detector de Conflitos: restaure Alt+Tab, Captura de Tela e identifique overlays/módulos externos em 1 clique.",
@@ -13,13 +14,13 @@
     "Segurança ECDSA P-256 & Verificação Digital: vínculo HWID reforçado, gestão segura de licenças e integridade SHA-256."
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-06T18:41:02-03:00",
-  "releaseTag": "v3.0.83-1796593262-afb1406",
-  "exeSha256": "54d85aae43b65d1d520c7b80ca7b08c2201a3e63ea37da41e3064d865662bb0f",
-  "setupSha256": "fb41390a49c154d4e16e0f7e0ab42cea1be70e11e04c554159f44fe8ed939221",
+  "commitDate": "2026-12-06T22:50:04-03:00",
+  "releaseTag": "v3.0.84-1796608204-dee2d90",
+  "exeSha256": "06b5112059008677ebbdb7bec641ef52ab397e80f6f3a3fbfae8726d59a31eae",
+  "setupSha256": "eaf3a0a2546e498d2fda6c642689403516e2d311dda44d86c80dc9ce2c9c6b0c",
   "modulesSha256": "e8a8e76389fc34f6ad67879536dacb0bffaa5ac9cac365f18a1aac8d14e30ee7",
-  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.83-1796593262-afb1406/VortexPROSetup.exe",
-  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.83-1796593262-afb1406/VortexPROSetup.exe",
+  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.84-1796608204-dee2d90/VortexPROSetup.exe",
+  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.84-1796608204-dee2d90/VortexPROSetup.exe",
   "modulesUrl": "",
-  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.83-1796593262-afb1406"
+  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.84-1796608204-dee2d90"
 }
