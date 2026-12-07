@@ -1,8 +1,8 @@
 {
-  "version": "3.0.86",
-  "commitSha": "3accdc0e3373bee36fef1d8f25e1274b2e00d9f4",
-  "shortSha": "3accdc0",
-  "commitEpoch": 1796609416,
+  "version": "3.0.87",
+  "commitSha": "e26bcde85b9134deed32c6c4add7c3842a6114d5",
+  "shortSha": "e26bcde",
+  "commitEpoch": 1796617550,
   "commitMessage": "Proteção Blindada NVIDIA e AMD: drivers, overlays e softwares de vídeo na bandeja nunca são encerrados por otimizadores ou limpeza de RAM.\nBandeja Ativa ao Fechar & Abertura Sem Travadinhas: minimizar para a bandeja ativado por padrão após instalar e animação inicial otimizada.\nMotor Quântico em Lote & Console Ao Vivo: aplique múltiplos ajustes de uma só vez com execução oculta e acompanhamento em tempo real.\nStandby List Cleaner Inteligente & Timer 0.50 ms: alívio automático de memória no kernel e resposta máxima apenas durante jogos.\nResgate do Windows & Detector de Conflitos: restaure Alt+Tab, Captura de Tela e identifique overlays/módulos externos em 1 clique.\nNovos Ajustes de CPU, GPU, Rede & Bufferbloat: Boost Mode, Coalescing Timer, MSI/IRQ Sem Core 0 e diagnóstico completo de latência.\nMicro-Benchmark & Backup .vpxprofile: compare resultados Antes vs Depois, compartilhe setups (VTX-CFG) e proteja sua configuração.\nSegurança ECDSA P-256 & Verificação Digital: vínculo HWID reforçado, gestão segura de licenças e integridade SHA-256.",
   "changelog": [
     "Proteção Blindada NVIDIA e AMD: drivers, overlays e softwares de vídeo na bandeja nunca são encerrados por otimizadores ou limpeza de RAM.",
@@ -15,13 +15,13 @@
     "Segurança ECDSA P-256 & Verificação Digital: vínculo HWID reforçado, gestão segura de licenças e integridade SHA-256."
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-06T23:10:16-03:00",
-  "releaseTag": "v3.0.86-1796609416-3accdc0",
-  "exeSha256": "b70fe77ff634c2964368d4f6b3a18ded1e73646094417a99a77d382cd20b776a",
-  "setupSha256": "dcab498110cddd462fbd21279e1bc82d399201a1a6b8aa6fdbc0b9df0acca24b",
+  "commitDate": "2026-12-07T01:25:50-03:00",
+  "releaseTag": "v3.0.87-1796617550-e26bcde",
+  "exeSha256": "793142e72d9e518897400b0cb76accdbf67344f24e046d12e9d49382aa66f39f",
+  "setupSha256": "3e5f96c9391a930ea202fabdc13f3c7e9a2bcbb626348207f9ee9c79f39f172f",
   "modulesSha256": "e8a8e76389fc34f6ad67879536dacb0bffaa5ac9cac365f18a1aac8d14e30ee7",
-  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.86-1796609416-3accdc0/VortexPROSetup.exe",
-  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.86-1796609416-3accdc0/VortexPROSetup.exe",
+  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.87-1796617550-e26bcde/VortexPROSetup.exe",
+  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.87-1796617550-e26bcde/VortexPROSetup.exe",
   "modulesUrl": "",
-  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.86-1796609416-3accdc0"
+  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.87-1796617550-e26bcde"
 }
