@@ -1,8 +1,8 @@
 {
-  "version": "3.0.95",
-  "commitSha": "68897e56773187013ab0d69fff480a5f0436fbfa",
-  "shortSha": "68897e5",
-  "commitEpoch": 1796787579,
+  "version": "3.0.96",
+  "commitSha": "994bf173208b41c9ef4e902095d70ff72287f4aa",
+  "shortSha": "994bf17",
+  "commitEpoch": 1796788005,
   "commitMessage": "Modo Economizar Memória (Normal / Alto com EcoQoS) reservando RAM física para o jogo sem travar o PC.\nMonitor de pressão de paginação/swap em tempo real com gatilho automático, integração Resizable BAR e Pagefile inteligente no SSD NVMe.\nBig Picture Console OS recriado com tema Vórtex Neon padrão, Aura Dinâmica e Resumo Pós-Jogo.\nCorreção definitiva do controle de som global e mute instantâneo na barra superior, Console OS e Configurações.\nNotificações inteligentes acionáveis (Limpeza, Temperatura e Inspetor de Processos da CPU) + console de prova CMD ao aplicar/reverter.\nModo Claro corrigido em todos os painéis + barra superior compacta responsiva + perfil GTA VI Port Xbox-PC.\nProteção NVIDIA/AMD blindada, Resgate do Windows em 1 clique e criptografia ECDSA P-256.",
   "changelog": [
     "Modo Economizar Memória (Normal / Alto com EcoQoS) reservando RAM física para o jogo sem travar o PC.",
@@ -14,13 +14,13 @@
     "Proteção NVIDIA/AMD blindada, Resgate do Windows em 1 clique e criptografia ECDSA P-256."
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-09T00:39:39-03:00",
-  "releaseTag": "v3.0.95-1796787579-68897e5",
-  "exeSha256": "1b5ebe21e5a2b65ebbe528e55e71f93cc07d522a154fdde02ecc0e9c1e0d4885",
-  "setupSha256": "99decff489198f91690151a82671e950b6b7320813b798ff679f8c5713f9f396",
+  "commitDate": "2026-12-09T00:46:45-03:00",
+  "releaseTag": "v3.0.96-1796788005-994bf17",
+  "exeSha256": "961a2d5f8e390cd23143e1e2206c877632f824e81e425dfaf193beba09f0caff",
+  "setupSha256": "07bdf1950546cd346d1d23d4d3f2679b857059c2d6f0f2bbfeb49afd61e8f0f1",
   "modulesSha256": "e8a8e76389fc34f6ad67879536dacb0bffaa5ac9cac365f18a1aac8d14e30ee7",
-  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.95-1796787579-68897e5/VortexPROSetup.exe",
-  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.95-1796787579-68897e5/VortexPROSetup.exe",
+  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.96-1796788005-994bf17/VortexPROSetup.exe",
+  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.96-1796788005-994bf17/VortexPROSetup.exe",
   "modulesUrl": "",
-  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.95-1796787579-68897e5"
+  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.96-1796788005-994bf17"
 }
