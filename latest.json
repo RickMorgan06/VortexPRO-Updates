@@ -1,8 +1,8 @@
 {
-  "version": "3.0.108",
-  "commitSha": "4841f7659a4dbb3f763f116fca0ecc0ffe29eab7",
-  "shortSha": "4841f76",
-  "commitEpoch": 1796942787,
+  "version": "3.0.109",
+  "commitSha": "3334447a439d00437f23876a7fd31881cb0a16c8",
+  "shortSha": "3334447",
+  "commitEpoch": 1796943229,
   "commitMessage": "Central do Sistema com 16 ferramentas coloridas por categoria e modais internos completamente redesenhados.\nOverlay OSD Pro recriado com 8 modelos visuais (incluindo Esports Pro, Studio Dados e Pílula Flutuante).\nDashboard com ícones translúcidos em vidro e abertura direta do modelo de CPU/GPU no navegador ao clicar.\nMenu Pós-Instalação direto para 28 apps essenciais + cards de Jogos restaurados e modos Leve/Médio/Máximo aprimorados.\nProteção NVIDIA/AMD blindada, Resgate do Windows em 1 clique e criptografia ECDSA P-256.",
   "changelog": [
     "Central do Sistema com 16 ferramentas coloridas por categoria e modais internos completamente redesenhados.",
@@ -12,13 +12,13 @@
     "Proteção NVIDIA/AMD blindada, Resgate do Windows em 1 clique e criptografia ECDSA P-256."
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-10T19:46:27-03:00",
-  "releaseTag": "v3.0.108-1796942787-4841f76",
-  "exeSha256": "7e63c72c9a4fa5076014cb70fd707289d12a3b0195cf175e450526bff25c3471",
-  "setupSha256": "1007718f7507d90bce2304d5b59f69930782d52a988f3f2f3a7f165b0d631eed",
+  "commitDate": "2026-12-10T19:53:49-03:00",
+  "releaseTag": "v3.0.109-1796943229-3334447",
+  "exeSha256": "b61065c69baf84f3b1f705584d3a46b59c35d6f0809599989f1141b08c976507",
+  "setupSha256": "d7ddde7b4619ff959250817ead44f02a5bd835b94b3d313b76b9c3b4b9bb444f",
   "modulesSha256": "e8a8e76389fc34f6ad67879536dacb0bffaa5ac9cac365f18a1aac8d14e30ee7",
-  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.108-1796942787-4841f76/VortexPROSetup.exe",
-  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.108-1796942787-4841f76/VortexPROSetup.exe",
+  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.109-1796943229-3334447/VortexPROSetup.exe",
+  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.109-1796943229-3334447/VortexPROSetup.exe",
   "modulesUrl": "",
-  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.108-1796942787-4841f76"
+  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.109-1796943229-3334447"
 }
