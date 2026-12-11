@@ -1,24 +1,23 @@
 {
-  "version": "3.0.112",
-  "commitSha": "7119c01dffc1d1155a4836a4d2bcf4db5de1afdf",
-  "shortSha": "7119c01",
-  "commitEpoch": 1796964100,
-  "commitMessage": "Central do Sistema com 16 ferramentas coloridas por categoria e modais internos completamente redesenhados.\nOverlay OSD Pro recriado com 8 modelos visuais (incluindo Esports Pro, Studio Dados e Pílula Flutuante).\nDashboard com ícones translúcidos em vidro e abertura direta do modelo de CPU/GPU no navegador ao clicar.\nMenu Pós-Instalação direto para 28 apps essenciais + cards de Jogos restaurados e modos Leve/Médio/Máximo aprimorados.\nProteção NVIDIA/AMD blindada, Resgate do Windows em 1 clique e criptografia ECDSA P-256.",
+  "version": "3.0.115",
+  "commitSha": "822e6ddb8aedcf0112efce8bdc276b42b51c84bb",
+  "shortSha": "822e6dd",
+  "commitEpoch": 1797028275,
+  "commitMessage": "Vórtex Clean sob demanda com modal animado ao vivo, botão Minimizar/Maximizar e confirmação manual no botão Concluído.\nItens iniciam desmarcados, barra flutuante Limpar Selecionados redesenhada e atualização automática da lista após exclusão.\nBotão oficial do Discord ativado na barra lateral e em Configurações (Telegram removido temporariamente).\nReconhecimento direto de hardware no TechPowerUp, perfil GTA VI (Port Xbox) e melhorias gerais de estabilidade.",
   "changelog": [
-    "Central do Sistema com 16 ferramentas coloridas por categoria e modais internos completamente redesenhados.",
-    "Overlay OSD Pro recriado com 8 modelos visuais (incluindo Esports Pro, Studio Dados e Pílula Flutuante).",
-    "Dashboard com ícones translúcidos em vidro e abertura direta do modelo de CPU/GPU no navegador ao clicar.",
-    "Menu Pós-Instalação direto para 28 apps essenciais + cards de Jogos restaurados e modos Leve/Médio/Máximo aprimorados.",
-    "Proteção NVIDIA/AMD blindada, Resgate do Windows em 1 clique e criptografia ECDSA P-256."
+    "Vórtex Clean sob demanda com modal animado ao vivo, botão Minimizar/Maximizar e confirmação manual no botão Concluído.",
+    "Itens iniciam desmarcados, barra flutuante Limpar Selecionados redesenhada e atualização automática da lista após exclusão.",
+    "Botão oficial do Discord ativado na barra lateral e em Configurações (Telegram removido temporariamente).",
+    "Reconhecimento direto de hardware no TechPowerUp, perfil GTA VI (Port Xbox) e melhorias gerais de estabilidade."
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-11T01:41:40-03:00",
-  "releaseTag": "v3.0.112-1796964100-7119c01",
-  "exeSha256": "ff56268d500da8c892b080435a3b1dba7c2d01cccddb3391d2df788f60233219",
-  "setupSha256": "feb98961ef1445996e94d07ce4b7595ff21f72b1858d851bf1d138a27d0cbdd2",
+  "commitDate": "2026-12-11T19:31:15-03:00",
+  "releaseTag": "v3.0.115-1797028275-822e6dd",
+  "exeSha256": "421aa68f076aeaa887081be98648a2a1ceaadec8623224565469a02fab2cac5a",
+  "setupSha256": "939ee5a9f3a864fb8b98c868d734d172e84fd4228a85b7a79c5f7896b6aaf234",
   "modulesSha256": "e8a8e76389fc34f6ad67879536dacb0bffaa5ac9cac365f18a1aac8d14e30ee7",
-  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.112-1796964100-7119c01/VortexPROSetup.exe",
-  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.112-1796964100-7119c01/VortexPROSetup.exe",
+  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.115-1797028275-822e6dd/VortexPROSetup.exe",
+  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.115-1797028275-822e6dd/VortexPROSetup.exe",
   "modulesUrl": "",
-  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.112-1796964100-7119c01"
+  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.115-1797028275-822e6dd"
 }
