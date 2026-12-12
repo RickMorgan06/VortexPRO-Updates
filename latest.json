@@ -1,22 +1,22 @@
 {
-  "version": "3.0.123",
-  "commitSha": "b359d47dbcc6ee4b178540aa95b049c9b69444ea",
-  "shortSha": "b359d47",
-  "commitEpoch": 1797096769,
-  "commitMessage": "Central unificada Processos com Processos abertos, Serviços e Inicialização / Análise em um só lugar.\nBotão Análise na Dashboard com escaneamento radar animado e diagnóstico completo do PC.\nScore do PC (%) no cabeçalho do Painel Hardware com calibração realista e sino amarelo corrigido.",
+  "version": "3.0.124",
+  "commitSha": "b8a43ec2108d08fed7362ac55698dcd25f38f073",
+  "shortSha": "b8a43ec",
+  "commitEpoch": 1797099574,
+  "commitMessage": "Nova opção para Desativar e Reativar Compressão de Memória do Windows (MMAgent) em Debloat Windows e Memória RAM.\nCentral unificada Processos + botão Análise Completa na Dashboard com diagnóstico completo.\nScore do PC (%) no cabeçalho do Painel Hardware com calibração realista e sino amarelo corrigido.",
   "changelog": [
-    "Central unificada Processos com Processos abertos, Serviços e Inicialização / Análise em um só lugar.",
-    "Botão Análise na Dashboard com escaneamento radar animado e diagnóstico completo do PC.",
+    "Nova opção para Desativar e Reativar Compressão de Memória do Windows (MMAgent) em Debloat Windows e Memória RAM.",
+    "Central unificada Processos + botão Análise Completa na Dashboard com diagnóstico completo.",
     "Score do PC (%) no cabeçalho do Painel Hardware com calibração realista e sino amarelo corrigido."
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-12T14:32:49-03:00",
-  "releaseTag": "v3.0.123-1797096769-b359d47",
-  "exeSha256": "d13686451999cbf0b85bdcaf43888ec8ccf6e922a9a836a0e5edaea84d526780",
-  "setupSha256": "a61b238d13cfe29896493df01e80764ec0e0b6fa640b52c8e774919ea8ffee4f",
+  "commitDate": "2026-12-12T15:19:34-03:00",
+  "releaseTag": "v3.0.124-1797099574-b8a43ec",
+  "exeSha256": "24b9c6bab95308d066322cd417870717868fc5576f4924a76a6d2e2efa89d344",
+  "setupSha256": "3c73601b3def446da6d83a63fa025a4e8da3196cb97c625434175b39a1f2afd2",
   "modulesSha256": "e8a8e76389fc34f6ad67879536dacb0bffaa5ac9cac365f18a1aac8d14e30ee7",
-  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.123-1797096769-b359d47/VortexPROSetup.exe",
-  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.123-1797096769-b359d47/VortexPROSetup.exe",
+  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.124-1797099574-b8a43ec/VortexPROSetup.exe",
+  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.124-1797099574-b8a43ec/VortexPROSetup.exe",
   "modulesUrl": "",
-  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.123-1797096769-b359d47"
+  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.124-1797099574-b8a43ec"
 }
