@@ -1,22 +1,22 @@
 {
-  "version": "3.0.122",
-  "commitSha": "2a49c5d2a5a71b13408b61434584c2c3ef53b6ae",
-  "shortSha": "2a49c5d",
-  "commitEpoch": 1797094420,
-  "commitMessage": "Nova aba BIOS & Hardware Advisor com verificação automática de RAM máxima, TPM 2.0, CSM, GPU PCIe, ReBAR e Turbo Boost.\nNovo Debloat Windows completo para remover apps pré-instalados do sistema e recursos padrão pesados.\nBotão direto Desativar / Reativar Windows Defender adicionado na Central do Sistema.",
+  "version": "3.0.123",
+  "commitSha": "b359d47dbcc6ee4b178540aa95b049c9b69444ea",
+  "shortSha": "b359d47",
+  "commitEpoch": 1797096769,
+  "commitMessage": "Central unificada Processos com Processos abertos, Serviços e Inicialização / Análise em um só lugar.\nBotão Análise na Dashboard com escaneamento radar animado e diagnóstico completo do PC.\nScore do PC (%) no cabeçalho do Painel Hardware com calibração realista e sino amarelo corrigido.",
   "changelog": [
-    "Nova aba BIOS & Hardware Advisor com verificação automática de RAM máxima, TPM 2.0, CSM, GPU PCIe, ReBAR e Turbo Boost.",
-    "Novo Debloat Windows completo para remover apps pré-instalados do sistema e recursos padrão pesados.",
-    "Botão direto Desativar / Reativar Windows Defender adicionado na Central do Sistema."
+    "Central unificada Processos com Processos abertos, Serviços e Inicialização / Análise em um só lugar.",
+    "Botão Análise na Dashboard com escaneamento radar animado e diagnóstico completo do PC.",
+    "Score do PC (%) no cabeçalho do Painel Hardware com calibração realista e sino amarelo corrigido."
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-12T13:53:40-03:00",
-  "releaseTag": "v3.0.122-1797094420-2a49c5d",
-  "exeSha256": "392e5b34d2e5f6307038c7284ee21a6d6270e3c75975e0ea81394dd917ba1e08",
-  "setupSha256": "e97eed92b63cb259a1c3787a05f7461c11f1b136873b21acbf2e88538295ca62",
+  "commitDate": "2026-12-12T14:32:49-03:00",
+  "releaseTag": "v3.0.123-1797096769-b359d47",
+  "exeSha256": "d13686451999cbf0b85bdcaf43888ec8ccf6e922a9a836a0e5edaea84d526780",
+  "setupSha256": "a61b238d13cfe29896493df01e80764ec0e0b6fa640b52c8e774919ea8ffee4f",
   "modulesSha256": "e8a8e76389fc34f6ad67879536dacb0bffaa5ac9cac365f18a1aac8d14e30ee7",
-  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.122-1797094420-2a49c5d/VortexPROSetup.exe",
-  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.122-1797094420-2a49c5d/VortexPROSetup.exe",
+  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.123-1797096769-b359d47/VortexPROSetup.exe",
+  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.123-1797096769-b359d47/VortexPROSetup.exe",
   "modulesUrl": "",
-  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.122-1797094420-2a49c5d"
+  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.123-1797096769-b359d47"
 }
