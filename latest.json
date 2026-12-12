@@ -1,23 +1,22 @@
 {
-  "version": "3.0.121",
-  "commitSha": "7b38746bd7bd417a723cdd45981434c1c9750641",
-  "shortSha": "7b38746",
-  "commitEpoch": 1797051968,
-  "commitMessage": "Vórtex Clean sob demanda com modal animado ao vivo, botão Minimizar/Maximizar e confirmação manual no botão Concluído.\nItens iniciam desmarcados, barra flutuante Limpar Selecionados redesenhada e atualização automática da lista após exclusão.\nBotão oficial do Discord ativado na barra lateral e em Configurações (Telegram removido temporariamente).\nReconhecimento direto de hardware no TechPowerUp, perfil GTA VI (Port Xbox) e melhorias gerais de estabilidade.",
+  "version": "3.0.122",
+  "commitSha": "2a49c5d2a5a71b13408b61434584c2c3ef53b6ae",
+  "shortSha": "2a49c5d",
+  "commitEpoch": 1797094420,
+  "commitMessage": "Nova aba BIOS & Hardware Advisor com verificação automática de RAM máxima, TPM 2.0, CSM, GPU PCIe, ReBAR e Turbo Boost.\nNovo Debloat Windows completo para remover apps pré-instalados do sistema e recursos padrão pesados.\nBotão direto Desativar / Reativar Windows Defender adicionado na Central do Sistema.",
   "changelog": [
-    "Vórtex Clean sob demanda com modal animado ao vivo, botão Minimizar/Maximizar e confirmação manual no botão Concluído.",
-    "Itens iniciam desmarcados, barra flutuante Limpar Selecionados redesenhada e atualização automática da lista após exclusão.",
-    "Botão oficial do Discord ativado na barra lateral e em Configurações (Telegram removido temporariamente).",
-    "Reconhecimento direto de hardware no TechPowerUp, perfil GTA VI (Port Xbox) e melhorias gerais de estabilidade."
+    "Nova aba BIOS & Hardware Advisor com verificação automática de RAM máxima, TPM 2.0, CSM, GPU PCIe, ReBAR e Turbo Boost.",
+    "Novo Debloat Windows completo para remover apps pré-instalados do sistema e recursos padrão pesados.",
+    "Botão direto Desativar / Reativar Windows Defender adicionado na Central do Sistema."
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-12T02:06:08-03:00",
-  "releaseTag": "v3.0.121-1797051968-7b38746",
-  "exeSha256": "f509572166424a45394825d32703e1235667994fb618c7d73754b6018e8adc19",
-  "setupSha256": "ba15670dc4f9407725894bbbbf286a3caf4a0a85dca78967f0d57bdf31168155",
+  "commitDate": "2026-12-12T13:53:40-03:00",
+  "releaseTag": "v3.0.122-1797094420-2a49c5d",
+  "exeSha256": "392e5b34d2e5f6307038c7284ee21a6d6270e3c75975e0ea81394dd917ba1e08",
+  "setupSha256": "e97eed92b63cb259a1c3787a05f7461c11f1b136873b21acbf2e88538295ca62",
   "modulesSha256": "e8a8e76389fc34f6ad67879536dacb0bffaa5ac9cac365f18a1aac8d14e30ee7",
-  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.121-1797051968-7b38746/VortexPROSetup.exe",
-  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.121-1797051968-7b38746/VortexPROSetup.exe",
+  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.122-1797094420-2a49c5d/VortexPROSetup.exe",
+  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.122-1797094420-2a49c5d/VortexPROSetup.exe",
   "modulesUrl": "",
-  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.121-1797051968-7b38746"
+  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.122-1797094420-2a49c5d"
 }
