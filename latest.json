@@ -1,8 +1,8 @@
 {
-  "version": "3.0.120",
-  "commitSha": "e8ee4188456f9c0ab015e5077d3f97ea06e23af3",
-  "shortSha": "e8ee418",
-  "commitEpoch": 1797045184,
+  "version": "3.0.121",
+  "commitSha": "7b38746bd7bd417a723cdd45981434c1c9750641",
+  "shortSha": "7b38746",
+  "commitEpoch": 1797051968,
   "commitMessage": "Vórtex Clean sob demanda com modal animado ao vivo, botão Minimizar/Maximizar e confirmação manual no botão Concluído.\nItens iniciam desmarcados, barra flutuante Limpar Selecionados redesenhada e atualização automática da lista após exclusão.\nBotão oficial do Discord ativado na barra lateral e em Configurações (Telegram removido temporariamente).\nReconhecimento direto de hardware no TechPowerUp, perfil GTA VI (Port Xbox) e melhorias gerais de estabilidade.",
   "changelog": [
     "Vórtex Clean sob demanda com modal animado ao vivo, botão Minimizar/Maximizar e confirmação manual no botão Concluído.",
@@ -11,13 +11,13 @@
     "Reconhecimento direto de hardware no TechPowerUp, perfil GTA VI (Port Xbox) e melhorias gerais de estabilidade."
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-12T00:13:04-03:00",
-  "releaseTag": "v3.0.120-1797045184-e8ee418",
-  "exeSha256": "42b08fe1bc63d2996fec4851d72443c44261ad4a79e56a927a446b0a3a009e15",
-  "setupSha256": "ae21a57fc45744950acf1890acf89da034aaeb5325d1fd64e45e50c7561453ec",
+  "commitDate": "2026-12-12T02:06:08-03:00",
+  "releaseTag": "v3.0.121-1797051968-7b38746",
+  "exeSha256": "f509572166424a45394825d32703e1235667994fb618c7d73754b6018e8adc19",
+  "setupSha256": "ba15670dc4f9407725894bbbbf286a3caf4a0a85dca78967f0d57bdf31168155",
   "modulesSha256": "e8a8e76389fc34f6ad67879536dacb0bffaa5ac9cac365f18a1aac8d14e30ee7",
-  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.120-1797045184-e8ee418/VortexPROSetup.exe",
-  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.120-1797045184-e8ee418/VortexPROSetup.exe",
+  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.121-1797051968-7b38746/VortexPROSetup.exe",
+  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.121-1797051968-7b38746/VortexPROSetup.exe",
   "modulesUrl": "",
-  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.120-1797045184-e8ee418"
+  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.121-1797051968-7b38746"
 }
