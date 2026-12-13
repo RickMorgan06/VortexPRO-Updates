@@ -1,22 +1,22 @@
 {
-  "version": "3.0.124",
-  "commitSha": "b8a43ec2108d08fed7362ac55698dcd25f38f073",
-  "shortSha": "b8a43ec",
-  "commitEpoch": 1797099574,
-  "commitMessage": "Nova opção para Desativar e Reativar Compressão de Memória do Windows (MMAgent) em Debloat Windows e Memória RAM.\nCentral unificada Processos + botão Análise Completa na Dashboard com diagnóstico completo.\nScore do PC (%) no cabeçalho do Painel Hardware com calibração realista e sino amarelo corrigido.",
+  "version": "3.0.125",
+  "commitSha": "8165ec0273632df4bc9b50a6bc4fc6dddb2ba942",
+  "shortSha": "8165ec0",
+  "commitEpoch": 1797140913,
+  "commitMessage": "BIOS & Hardware e Debloat do Windows reconstruídos do zero com scanner animado e ícones individuais.\nNVIDIA GPU Unlock (Estado P0, MSI Mode, Power Limit nvidia-smi, HAGS+ASPM) + bloqueio completo de coleta de dados.\nNovo widget Score do PC em SVG translúcido corrigido no Painel Hardware em Tempo Real.",
   "changelog": [
-    "Nova opção para Desativar e Reativar Compressão de Memória do Windows (MMAgent) em Debloat Windows e Memória RAM.",
-    "Central unificada Processos + botão Análise Completa na Dashboard com diagnóstico completo.",
-    "Score do PC (%) no cabeçalho do Painel Hardware com calibração realista e sino amarelo corrigido."
+    "BIOS & Hardware e Debloat do Windows reconstruídos do zero com scanner animado e ícones individuais.",
+    "NVIDIA GPU Unlock (Estado P0, MSI Mode, Power Limit nvidia-smi, HAGS+ASPM) + bloqueio completo de coleta de dados.",
+    "Novo widget Score do PC em SVG translúcido corrigido no Painel Hardware em Tempo Real."
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-12T15:19:34-03:00",
-  "releaseTag": "v3.0.124-1797099574-b8a43ec",
-  "exeSha256": "24b9c6bab95308d066322cd417870717868fc5576f4924a76a6d2e2efa89d344",
-  "setupSha256": "3c73601b3def446da6d83a63fa025a4e8da3196cb97c625434175b39a1f2afd2",
+  "commitDate": "2026-12-13T02:48:33-03:00",
+  "releaseTag": "v3.0.125-1797140913-8165ec0",
+  "exeSha256": "45e5b446d3dd035bcb4f4a643fca33151633985ba008eff1b2513033e75ebaea",
+  "setupSha256": "192728d75a70840928267f9c5caf93f68f920e06b52c60cc04caa706daa8d1e1",
   "modulesSha256": "e8a8e76389fc34f6ad67879536dacb0bffaa5ac9cac365f18a1aac8d14e30ee7",
-  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.124-1797099574-b8a43ec/VortexPROSetup.exe",
-  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.124-1797099574-b8a43ec/VortexPROSetup.exe",
+  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.125-1797140913-8165ec0/VortexPROSetup.exe",
+  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.125-1797140913-8165ec0/VortexPROSetup.exe",
   "modulesUrl": "",
-  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.124-1797099574-b8a43ec"
+  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.125-1797140913-8165ec0"
 }
