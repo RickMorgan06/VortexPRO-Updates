@@ -1,8 +1,8 @@
 {
   "version": "3.0.125",
-  "commitSha": "8165ec0273632df4bc9b50a6bc4fc6dddb2ba942",
-  "shortSha": "8165ec0",
-  "commitEpoch": 1797140913,
+  "commitSha": "2fa46bc71cec0e39b657d10ccfe96af2c13bb664",
+  "shortSha": "2fa46bc",
+  "commitEpoch": 1797273277,
   "commitMessage": "BIOS & Hardware e Debloat do Windows reconstruídos do zero com scanner animado e ícones individuais.\nNVIDIA GPU Unlock (Estado P0, MSI Mode, Power Limit nvidia-smi, HAGS+ASPM) + bloqueio completo de coleta de dados.\nNovo widget Score do PC em SVG translúcido corrigido no Painel Hardware em Tempo Real.",
   "changelog": [
     "BIOS & Hardware e Debloat do Windows reconstruídos do zero com scanner animado e ícones individuais.",
@@ -10,13 +10,13 @@
     "Novo widget Score do PC em SVG translúcido corrigido no Painel Hardware em Tempo Real."
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-13T02:48:33-03:00",
-  "releaseTag": "v3.0.125-1797140913-8165ec0",
-  "exeSha256": "45e5b446d3dd035bcb4f4a643fca33151633985ba008eff1b2513033e75ebaea",
-  "setupSha256": "192728d75a70840928267f9c5caf93f68f920e06b52c60cc04caa706daa8d1e1",
+  "commitDate": "2026-12-14T15:34:37-03:00",
+  "releaseTag": "v3.0.125-1797273277-2fa46bc",
+  "exeSha256": "de6f2eed7f562ca3d2df3d1cac0aafe8ef48aefdec9f2b88b46df0b75e8f6331",
+  "setupSha256": "90bd24578343db0f35f5c9d484efda75fd5e979b39c6ad8366cf3bff3c93e43f",
   "modulesSha256": "e8a8e76389fc34f6ad67879536dacb0bffaa5ac9cac365f18a1aac8d14e30ee7",
-  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.125-1797140913-8165ec0/VortexPROSetup.exe",
-  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.125-1797140913-8165ec0/VortexPROSetup.exe",
+  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.125-1797273277-2fa46bc/VortexPROSetup.exe",
+  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.125-1797273277-2fa46bc/VortexPROSetup.exe",
   "modulesUrl": "",
-  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.125-1797140913-8165ec0"
+  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.125-1797273277-2fa46bc"
 }
