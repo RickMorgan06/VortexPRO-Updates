@@ -1,22 +1,22 @@
 {
-  "version": "3.0.125",
-  "commitSha": "2fa46bc71cec0e39b657d10ccfe96af2c13bb664",
-  "shortSha": "2fa46bc",
-  "commitEpoch": 1797273277,
-  "commitMessage": "BIOS & Hardware e Debloat do Windows reconstruídos do zero com scanner animado e ícones individuais.\nNVIDIA GPU Unlock (Estado P0, MSI Mode, Power Limit nvidia-smi, HAGS+ASPM) + bloqueio completo de coleta de dados.\nNovo widget Score do PC em SVG translúcido corrigido no Painel Hardware em Tempo Real.",
+  "version": "3.0.127",
+  "commitSha": "8706c501439ea7a081b3367f03a5fe8b3d45cdd9",
+  "shortSha": "8706c50",
+  "commitEpoch": 1797648741,
+  "commitMessage": "Big Picture standalone com temas PS5, PS4 e Xbox corrigidos e vídeos/banners ao vivo.\nDetector de Mineradores com animação em tempo real e varredura de pastas do sistema.\nLimpar Disco corrigido, botão direto para Processos, Emuladores e Setup com verificador de PC.",
   "changelog": [
-    "BIOS & Hardware e Debloat do Windows reconstruídos do zero com scanner animado e ícones individuais.",
-    "NVIDIA GPU Unlock (Estado P0, MSI Mode, Power Limit nvidia-smi, HAGS+ASPM) + bloqueio completo de coleta de dados.",
-    "Novo widget Score do PC em SVG translúcido corrigido no Painel Hardware em Tempo Real."
+    "Big Picture standalone com temas PS5, PS4 e Xbox corrigidos e vídeos/banners ao vivo.",
+    "Detector de Mineradores com animação em tempo real e varredura de pastas do sistema.",
+    "Limpar Disco corrigido, botão direto para Processos, Emuladores e Setup com verificador de PC."
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-14T15:34:37-03:00",
-  "releaseTag": "v3.0.125-1797273277-2fa46bc",
-  "exeSha256": "de6f2eed7f562ca3d2df3d1cac0aafe8ef48aefdec9f2b88b46df0b75e8f6331",
-  "setupSha256": "90bd24578343db0f35f5c9d484efda75fd5e979b39c6ad8366cf3bff3c93e43f",
+  "commitDate": "2026-12-18T23:52:21-03:00",
+  "releaseTag": "v3.0.127-1797648741-8706c50",
+  "exeSha256": "006acaa1e274e6c256c79895ee250bddc9ab8b6ef8941d3083c67fc1e9b6f8cc",
+  "setupSha256": "6a4171730e86abd07b0762d1c6e60eb9a77bc53e9bc6b6862e2330c0e4ae75e9",
   "modulesSha256": "e8a8e76389fc34f6ad67879536dacb0bffaa5ac9cac365f18a1aac8d14e30ee7",
-  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.125-1797273277-2fa46bc/VortexPROSetup.exe",
-  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.125-1797273277-2fa46bc/VortexPROSetup.exe",
+  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.127-1797648741-8706c50/VortexPROSetup.exe",
+  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.127-1797648741-8706c50/VortexPROSetup.exe",
   "modulesUrl": "",
-  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.125-1797273277-2fa46bc"
+  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.127-1797648741-8706c50"
 }
