@@ -1,22 +1,22 @@
 {
-  "version": "3.0.128",
-  "commitSha": "f9298712b177797db22abc9c613009095d89efa5",
-  "shortSha": "f929871",
-  "commitEpoch": 1797649043,
-  "commitMessage": "Big Picture standalone com temas PS5, PS4 e Xbox corrigidos e vídeos/banners ao vivo.\nDetector de Mineradores com animação em tempo real e varredura de pastas do sistema.\nLimpar Disco corrigido, botão direto para Processos, Emuladores e Setup com verificador de PC.",
+  "version": "3.0.129",
+  "commitSha": "0391be21fb7d6c956101f6cbb4caccf0266984a3",
+  "shortSha": "0391be2",
+  "commitEpoch": 1797649634,
+  "commitMessage": "Fim do salto de scroll ao clicar em jogos no Big Picture (Hub e Console Mode).\nBotão de som/mudo não reinicia mais o banner nem o trailer.\nBotão Mineradores integrado na Seção 3 da Central do Sistema.",
   "changelog": [
-    "Big Picture standalone com temas PS5, PS4 e Xbox corrigidos e vídeos/banners ao vivo.",
-    "Detector de Mineradores com animação em tempo real e varredura de pastas do sistema.",
-    "Limpar Disco corrigido, botão direto para Processos, Emuladores e Setup com verificador de PC."
+    "Fim do salto de scroll ao clicar em jogos no Big Picture (Hub e Console Mode).",
+    "Botão de som/mudo não reinicia mais o banner nem o trailer.",
+    "Botão Mineradores integrado na Seção 3 da Central do Sistema."
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-18T23:57:23-03:00",
-  "releaseTag": "v3.0.128-1797649043-f929871",
-  "exeSha256": "b101f005667f7f8de531c43014e17836e514e96efc20eebc58cc37d14ca95e14",
-  "setupSha256": "ff1debe9855e060910a332dd2aad70d426afab35db6fa842005611ca2b03cedc",
+  "commitDate": "2026-12-19T00:07:14-03:00",
+  "releaseTag": "v3.0.129-1797649634-0391be2",
+  "exeSha256": "e5849af687e5f049acda5a29fe3219e83dc5d74dc9bccd2670cedfc217d9718c",
+  "setupSha256": "cda5ce515ecefe3bcf58710231b464e406cddf4d75e9161e4a6684be723c6e44",
   "modulesSha256": "e8a8e76389fc34f6ad67879536dacb0bffaa5ac9cac365f18a1aac8d14e30ee7",
-  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.128-1797649043-f929871/VortexPROSetup.exe",
-  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.128-1797649043-f929871/VortexPROSetup.exe",
+  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.129-1797649634-0391be2/VortexPROSetup.exe",
+  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.129-1797649634-0391be2/VortexPROSetup.exe",
   "modulesUrl": "",
-  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.128-1797649043-f929871"
+  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.129-1797649634-0391be2"
 }
