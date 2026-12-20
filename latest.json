@@ -1,22 +1,22 @@
 {
-  "version": "3.0.142",
-  "commitSha": "ac925c93122757dca5d95e26f634e40050d45cbe",
-  "shortSha": "ac925c9",
-  "commitEpoch": 1797742526,
-  "commitMessage": "Painéis dinâmicos AMD Adrenalin, NVIDIA App e Intel Arc com detecção real de hardware.\nCheckout in-app corrigido com contador ao vivo, confirmação automática e cancelar.\nSite oficial https://www.vortexprobr.xyz e README atualizados.",
+  "version": "3.0.143",
+  "commitSha": "7f6459e42dd645bd3ccb60230f1b45ec448147e4",
+  "shortSha": "7f6459e",
+  "commitEpoch": 1797780807,
+  "commitMessage": "VÓRTEX PRO gratuito temporariamente durante os testes da comunidade.\n180 dias de acesso PRO liberados ao criar conta gratuita.\nPagamentos pausados com aviso claro de desenvolvimento.",
   "changelog": [
-    "Painéis dinâmicos AMD Adrenalin, NVIDIA App e Intel Arc com detecção real de hardware.",
-    "Checkout in-app corrigido com contador ao vivo, confirmação automática e cancelar.",
-    "Site oficial https://www.vortexprobr.xyz e README atualizados."
+    "VÓRTEX PRO gratuito temporariamente durante os testes da comunidade.",
+    "180 dias de acesso PRO liberados ao criar conta gratuita.",
+    "Pagamentos pausados com aviso claro de desenvolvimento."
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-20T01:55:26-03:00",
-  "releaseTag": "v3.0.142-1797742526-ac925c9",
-  "exeSha256": "5991c1b49fb45f82b4bcaa1c667d3a3d0a883a0d4be1696eb5598ce9299974ab",
-  "setupSha256": "8611632c527cf66d3cf18dc193613f10a1016db837fe195c357be0877ac91ed5",
+  "commitDate": "2026-12-20T12:33:27-03:00",
+  "releaseTag": "v3.0.143-1797780807-7f6459e",
+  "exeSha256": "a71c0477e7c4ad6b6524e143c59cd66658f621834f7b480fe2438fdc9013a45c",
+  "setupSha256": "9e190a7e71ffdd85ba31a7531fe65ca0ff8c4228639fddae5521031aee2571b3",
   "modulesSha256": "e8a8e76389fc34f6ad67879536dacb0bffaa5ac9cac365f18a1aac8d14e30ee7",
-  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.142-1797742526-ac925c9/VortexPROSetup.exe",
-  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.142-1797742526-ac925c9/VortexPROSetup.exe",
+  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.143-1797780807-7f6459e/VortexPROSetup.exe",
+  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.143-1797780807-7f6459e/VortexPROSetup.exe",
   "modulesUrl": "",
-  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.142-1797742526-ac925c9"
+  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.143-1797780807-7f6459e"
 }
