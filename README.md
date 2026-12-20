@@ -15,28 +15,33 @@
 Desenvolvido por **RickMorgan** • **Software Proprietário (Closed-Source)**
 
 <p>
+  <a href="https://www.vortexprobr.xyz">
+    <img src="https://img.shields.io/badge/Site%20Oficial-vortexprobr.xyz-E50914?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site Oficial VÓRTEX PRO" />
+  </a>
   <a href="https://github.com/RickMorgan06/VortexPRO-Updates/releases/latest/download/VortexPROSetup.exe">
-    <img src="https://img.shields.io/badge/Download-VortexPROSetup.exe-E50914?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar VortexPROSetup.exe" />
+    <img src="https://img.shields.io/badge/Download-VortexPROSetup.exe-111827?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar VortexPROSetup.exe" />
   </a>
   <a href="https://github.com/RickMorgan06/VortexPRO-Updates/releases/latest">
-    <img src="https://img.shields.io/github/v/release/RickMorgan06/VortexPRO-Updates?style=for-the-badge&label=Vers%C3%A3o&color=111827&logo=github" alt="Última Versão" />
+    <img src="https://img.shields.io/github/v/release/RickMorgan06/VortexPRO-Updates?style=for-the-badge&label=Vers%C3%A3o&color=1F2937&logo=github" alt="Última Versão" />
   </a>
-  <a href="https://github.com/RickMorgan06/VortexPRO-Updates">
-    <img src="https://img.shields.io/badge/C%C3%B3digo-Closed--Source%20(Privado)-7C3AED?style=for-the-badge&logo=shield&logoColor=white" alt="Closed-Source" />
+  <a href="https://discord.gg/W2DY464Swz">
+    <img src="https://img.shields.io/badge/Discord-Comunidade-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Oficial" />
+  </a>
+  <a href="https://ko-fi.com/vortexprok">
+    <img src="https://img.shields.io/badge/Apoiar-Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Apoiar no Ko-fi" />
   </a>
   <a href="https://github.com/RickMorgan06/VortexPRO-Updates">
     <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D6?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows 10 e 11 x64" />
   </a>
-  <a href="https://github.com/RickMorgan06/VortexPRO-Updates/stargazers">
-    <img src="https://img.shields.io/github/stars/RickMorgan06/VortexPRO-Updates?style=for-the-badge&label=Stars&color=F59E0B&logo=github" alt="Estrelas no GitHub" />
-  </a>
 </p>
 
 <p>
-  <a href="#-como-baixar-e-instalar"><strong>📥 Baixar Instalador Oficial</strong></a> •
+  <a href="https://www.vortexprobr.xyz"><strong>🌐 Site Oficial</strong></a> •
+  <a href="#-como-baixar-e-instalar"><strong>📥 Baixar Instalador</strong></a> •
   <a href="#-suíte-completa-de-recursos"><strong>⚡ Ver Recursos</strong></a> •
-  <a href="#-código-fechado-segurança-e-integridade"><strong>🔒 Segurança &amp; Closed-Source</strong></a> •
-  <a href="https://github.com/RickMorgan06/VortexPRO-Updates/releases"><strong>📦 Todas as Releases</strong></a>
+  <a href="https://discord.gg/W2DY464Swz"><strong>💬 Discord</strong></a> •
+  <a href="#-código-fechado-segurança-e-integridade"><strong>🔒 Segurança</strong></a> •
+  <a href="https://github.com/RickMorgan06/VortexPRO-Updates/releases"><strong>📦 Releases</strong></a>
 </p>
 
 </div>
@@ -70,11 +75,12 @@ Construído nativamente em **C# / .NET 8 (WPF)** com interface moderna em vidro 
 
 | Pilar | O que entrega na prática |
 | :--- | :--- |
-| **⚡ Otimização Segura & Reversível** | **+300 tweaks criptografados (`tweaks.vpx`)**, planos prontos em 1 clique, **33 planos de energia**, **Standby List Cleaner no kernel**, histórico com **reversão em lote** e código portátil (`VTX-CFG-...`). |
+| **⚡ Otimização por Marca** | **+300 tweaks criptografados (`tweaks.vpx`)**, painéis dinâmicos estilo **AMD Adrenalin / NVIDIA App / Intel Arc** com detecção real de CPU, GPU e driver (hardware ausente fica cinza), **33 planos de energia** e **reversão em 1 clique**. |
+| **🎮 Big Picture Independente** | Executável dedicado (**`VORTEX_BIG_PICTURE.exe`**) com **Console Mode** e **Vórtex Hub**, scan automático de jogos, trailers/banners HD com áudio ao vivo, temas **PS5 / PS4 / Xbox / Switch** e suporte a controle. |
+| **🛡️ Segurança & Limpeza** | **Detector de Mineradores** (varredura animada de processos e pastas suspeitas), **Central do Sistema** reorganizada, **Limpeza Profunda** de caches de GPU/Windows/navegadores e **Win Defender** integrado. |
 | **🎧 Áudio Tático Competitivo** | Equalização paramétrica ao vivo via **Equalizer APO**, **Modo Passos Pro**, **Radar Sonoro 360°** e calibragem por modelo de headset e FPS. |
-| **🚀 Upscale Multi-GPU** | Gerenciador dedicado para **AMD FSR 4** e **NVIDIA DLSS 5** com detecção de jogos compatíveis, backup automático e bloqueio preventivo em títulos com anti-cheat online. |
-| **🎮 Experiência Console & OSD** | **Modo Big Picture** em tela cheia sem bordas, **Game Booster inteligente** (afinidade P-Core/E-Core), **Overlay OSD Pro** em 5 estilos, **Replay MP4 em RAM** e **Benchmark Antes vs Depois**. |
-| **🛡️ Saúde & Verificação Real** | Telemetria de CPU/GPU/RAM/SSD ao vivo, verificação de **Hz reais do monitor**, **VBS/HVCI**, **XMP/EXPO**, **SMART dos SSDs** e exportação de relatório técnico `.txt`. |
+| **🚀 Emuladores, Ports & Upscale** | Otimizações para emuladores (**PS2, PS3, Xbox, Switch**) e ports modernos, além de **AMD FSR 4** e **NVIDIA DLSS 5** com backup automático e bloqueio preventivo em jogos com anti-cheat online. |
+| **💳 Planos & 27 Dias Grátis** | Teste **7 dias grátis sem conta + 20 dias extras ao criar conta** (27 dias no total). Checkout integrado via **Pix, Cartão (Mercado Pago), PayPal e Cripto (NOWPayments)** com contador ao vivo e ativação automática. |
 
 ---
 
@@ -156,6 +162,6 @@ Construído nativamente em **C# / .NET 8 (WPF)** com interface moderna em vidro 
 ### Curtiu o projeto? Clique em ⭐ **Star** lá no topo!
 
 **VÓRTEX PRO OPTIMIZER** • Desenvolvido por **RickMorgan** • **All Rights Reserved (Closed-Source)**  
-[📥 Baixar Última Versão](https://github.com/RickMorgan06/VortexPRO-Updates/releases/latest/download/VortexPROSetup.exe) • [📋 Notas de Lançamento](https://github.com/RickMorgan06/VortexPRO-Updates/releases)
+[🌐 Site Oficial](https://www.vortexprobr.xyz) • [📥 Baixar Última Versão](https://github.com/RickMorgan06/VortexPRO-Updates/releases/latest/download/VortexPROSetup.exe) • [💬 Discord](https://discord.gg/W2DY464Swz) • [❤️ Apoiar no Ko-fi](https://ko-fi.com/vortexprok) • [📋 Releases](https://github.com/RickMorgan06/VortexPRO-Updates/releases)
 
 </div>
