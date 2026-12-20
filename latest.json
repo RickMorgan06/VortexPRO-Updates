@@ -1,8 +1,8 @@
 {
-  "version": "3.0.139",
-  "commitSha": "b8b12c44183fd5a99445cd3331f22f55761247bf",
-  "shortSha": "b8b12c4",
-  "commitEpoch": 1797708971,
+  "version": "3.0.140",
+  "commitSha": "30cf254eb241542101de37474691cda394b88ad9",
+  "shortSha": "30cf254",
+  "commitEpoch": 1797733807,
   "commitMessage": "Fim do salto de scroll ao clicar em jogos no Big Picture (Hub e Console Mode).\nBotão de som/mudo não reinicia mais o banner nem o trailer.\nBotão Mineradores integrado na Seção 3 da Central do Sistema.",
   "changelog": [
     "Fim do salto de scroll ao clicar em jogos no Big Picture (Hub e Console Mode).",
@@ -10,13 +10,13 @@
     "Botão Mineradores integrado na Seção 3 da Central do Sistema."
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-19T16:36:11-03:00",
-  "releaseTag": "v3.0.139-1797708971-b8b12c4",
-  "exeSha256": "65c8a0a23194b6c3a0c5752d936049b1587edd0d343c798ccef1ca2deef3ed73",
-  "setupSha256": "31e7a13cd23bf4ae4ef1fa57623452925a110a061fd059a21486d40c795a3848",
+  "commitDate": "2026-12-19T23:30:07-03:00",
+  "releaseTag": "v3.0.140-1797733807-30cf254",
+  "exeSha256": "4003827197e14fde1d041c8d716d5a028501c7d9ef6f91e1f219acd9602306f2",
+  "setupSha256": "260f6b1fd9f0ddf66b1edf9d9da5b3b9498caa9bcff16e14f0a1a46c1005b821",
   "modulesSha256": "e8a8e76389fc34f6ad67879536dacb0bffaa5ac9cac365f18a1aac8d14e30ee7",
-  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.139-1797708971-b8b12c4/VortexPROSetup.exe",
-  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.139-1797708971-b8b12c4/VortexPROSetup.exe",
+  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.140-1797733807-30cf254/VortexPROSetup.exe",
+  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.140-1797733807-30cf254/VortexPROSetup.exe",
   "modulesUrl": "",
-  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.139-1797708971-b8b12c4"
+  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.140-1797733807-30cf254"
 }
