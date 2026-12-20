@@ -1,22 +1,22 @@
 {
-  "version": "3.0.140",
-  "commitSha": "30cf254eb241542101de37474691cda394b88ad9",
-  "shortSha": "30cf254",
-  "commitEpoch": 1797733807,
-  "commitMessage": "Fim do salto de scroll ao clicar em jogos no Big Picture (Hub e Console Mode).\nBotão de som/mudo não reinicia mais o banner nem o trailer.\nBotão Mineradores integrado na Seção 3 da Central do Sistema.",
+  "version": "3.0.141",
+  "commitSha": "b032b235a8d76536b398f61d61f60b0eb0f7af5e",
+  "shortSha": "b032b23",
+  "commitEpoch": 1797738691,
+  "commitMessage": "Painéis dinâmicos AMD Adrenalin, NVIDIA App e Intel Arc com detecção real de hardware.\nCheckout in-app corrigido com contador ao vivo, confirmação automática e cancelar.\nSite oficial https://www.vortexprobr.xyz e README atualizados.",
   "changelog": [
-    "Fim do salto de scroll ao clicar em jogos no Big Picture (Hub e Console Mode).",
-    "Botão de som/mudo não reinicia mais o banner nem o trailer.",
-    "Botão Mineradores integrado na Seção 3 da Central do Sistema."
+    "Painéis dinâmicos AMD Adrenalin, NVIDIA App e Intel Arc com detecção real de hardware.",
+    "Checkout in-app corrigido com contador ao vivo, confirmação automática e cancelar.",
+    "Site oficial https://www.vortexprobr.xyz e README atualizados."
   ],
   "commitAuthor": "Jaderson",
-  "commitDate": "2026-12-19T23:30:07-03:00",
-  "releaseTag": "v3.0.140-1797733807-30cf254",
-  "exeSha256": "4003827197e14fde1d041c8d716d5a028501c7d9ef6f91e1f219acd9602306f2",
-  "setupSha256": "260f6b1fd9f0ddf66b1edf9d9da5b3b9498caa9bcff16e14f0a1a46c1005b821",
+  "commitDate": "2026-12-20T00:51:31-03:00",
+  "releaseTag": "v3.0.141-1797738691-b032b23",
+  "exeSha256": "b858e93bca635b05e778504abad8639cb4c55005a9f21012c96bbecdcaeacc69",
+  "setupSha256": "fb34677d6a9e9f6dcf0ee8ebf820b6c399ec9b340dc4be842e2daceedf54dd59",
   "modulesSha256": "e8a8e76389fc34f6ad67879536dacb0bffaa5ac9cac365f18a1aac8d14e30ee7",
-  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.140-1797733807-30cf254/VortexPROSetup.exe",
-  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.140-1797733807-30cf254/VortexPROSetup.exe",
+  "downloadUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.141-1797738691-b032b23/VortexPROSetup.exe",
+  "setupUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/download/v3.0.141-1797738691-b032b23/VortexPROSetup.exe",
   "modulesUrl": "",
-  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.140-1797733807-30cf254"
+  "releaseUrl": "https://github.com/RickMorgan06/VortexPRO-Updates/releases/tag/v3.0.141-1797738691-b032b23"
 }
